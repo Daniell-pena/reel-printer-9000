@@ -1,18 +1,20 @@
 {
-  "name": "claude-content-kit",
+  "name": "reel-printer-9000",
   "version": "0.1.0",
-  "description": "Edita reels, carruseles y captions con Claude Code, con tu propia marca. Pipeline real de video: corte, tone map por clip, subtitulos, graficos, efectos y audio nivelado en una sola pasada de ffmpeg.",
+  "description": "Edita Reels y TikToks como un profesional sin saber nada de edicion. Corte por voz, tone map por clip, subtitulos que no se apilan, graficos de vidrio, efectos y audio nivelado, en una sola pasada de ffmpeg.",
   "author": {
     "name": "Daniel Pena"
   },
-  "homepage": "https://github.com/daniellpena/claude-content-kit",
+  "homepage": "https://github.com/daniell-pena/reel-printer-9000",
   "license": "MIT",
   "keywords": [
-    "video",
     "reels",
-    "instagram",
+    "tiktok",
+    "video",
     "ffmpeg",
+    "viral",
     "contenido",
-    "marca-personal"
+    "marca-personal",
+    "shorts"
   ]
 }
