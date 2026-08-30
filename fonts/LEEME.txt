@@ -1,0 +1,1 @@
+Pon aqui tus .ttf. El .gitignore no los sube.

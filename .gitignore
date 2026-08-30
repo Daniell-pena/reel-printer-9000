@@ -1,0 +1,7 @@
+mi-marca.json
+proyectos/
+fonts/*.ttf
+fonts/*.otf
+__pycache__/
+*.pyc
+.DS_Store

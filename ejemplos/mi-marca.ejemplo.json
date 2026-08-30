@@ -1,0 +1,54 @@
+{
+  "_comentario": "Copia este archivo a la raiz como mi-marca.json, o deja que /setup lo escriba por ti.",
+
+  "marca": {
+    "nombre": "Tu Nombre",
+    "handle": "@tu_cuenta",
+    "idioma": "es",
+    "voz": "Casual, directo, sin buzzwords. Frases cortas. Nada de emoji."
+  },
+
+  "color": {
+    "acento": "#E8944A",
+    "fondo_oscuro": "#0A0A0A",
+    "fondo_claro": "#FAF8F4",
+    "texto": "#FFFFFF",
+    "_nota": "Si el video habla de una app concreta, el acento del video pasa a ser el color oficial de esa app. El acento de aqui es el tuyo, para cuando el video es sobre ti."
+  },
+
+  "tipografia": {
+    "titular": { "familia": "Anton", "archivo": "fonts/Anton-Regular.ttf" },
+    "italica": { "familia": "Playfair Display Italic", "archivo": "fonts/PlayfairDisplay-Italic.ttf" },
+    "_nota": "Dos y solo dos: una sans negra para los datos y una serif italica para los conectores. Alternan de frase en frase."
+  },
+
+  "subtitulos": {
+    "tamano_px": 112,
+    "margen_inferior_px": 300,
+    "max_caracteres_linea": 14,
+    "max_lineas": 2,
+    "palabras_por_pantalla": [3, 5]
+  },
+
+  "video": {
+    "ancho": 1080,
+    "alto": 1920,
+    "fps": 30,
+    "zona_segura": { "arriba": 300, "abajo": 1560 },
+    "golpe_maximo_s": 3.0,
+    "loudness_lufs": -14,
+    "true_peak_db": -1.0
+  },
+
+  "binarios": {
+    "ffmpeg": "",
+    "ffprobe": "",
+    "_nota": "Dejalo vacio para buscar en el PATH. Si tu antivirus bloquea el ffmpeg del PATH, pon aqui la ruta completa a otro."
+  },
+
+  "publicacion": {
+    "cta": "Comenta \"EDITOR\" y te mando el repo.",
+    "hashtags": ["#claudecode", "#automatizacion", "#contenido", "#ia", "#dev"],
+    "colaboradores": []
+  }
+}
