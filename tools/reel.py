@@ -464,6 +464,11 @@ def margen_subs(caras, acercar):
 
 
 # --------------------------------------------------------- 4. subtitulos -----
+# palabras que no pueden cerrar una pantalla: se van con lo que sigue
+SUELTAS = set("a an the and or but of to in on at for with your my his her its our their is are "
+              "el la los las un una unos unas y e o u de del al en con por para que tu su mi se lo es".split())
+
+
 def bloques_de(pal):
     """Agrupa en pantallas: pocas palabras, y siempre corta en punto o pausa."""
     maxp = (SUBS.get("palabras_por_pantalla") or [3, 5])[-1]
@@ -480,8 +485,12 @@ def bloques_de(pal):
     for p in pal:
         if cur and (len(cur) >= maxp or len(lineas(cur + [p])) > maxl or termina(cur[-1][0])
                     or len(cur[-1]) > 3 or p[1] - cur[-1][2] > 0.6):
+            pasan = []
+            if not (termina(cur[-1][0]) or len(cur[-1]) > 3 or p[1] - cur[-1][2] > 0.6):
+                while len(cur) > 1 and norm(cur[-1][0]) in SUELTAS:
+                    pasan.insert(0, cur.pop())
             salen.append(lineas(cur))
-            cur = []
+            cur = pasan
         cur.append(p)
     if cur:
         salen.append(lineas(cur))
@@ -905,7 +914,8 @@ def main():
         if n in dejar:
             f["fuera"] = ""
         marca = f"QUITADA ({f['fuera']})  " if f["fuera"] else ""
-        lineas.append(f"{n:3d}. {marca}{' '.join(p[0] for p in f['w']) or '(sin voz)'}")
+        dura = f"[{f['w'][-1][2] - f['w'][0][1]:.1f} s] " if f["w"] else ""
+        lineas.append(f"{n:3d}. {dura}{marca}{' '.join(p[0] for p in f['w']) or '(sin voz)'}")
     (listo / "texto.txt").write_text("\n".join(lineas) + "\n", encoding="utf-8")
     print("\n" + "\n".join(lineas))
     if a.solo_texto:

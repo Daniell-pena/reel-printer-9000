@@ -14,20 +14,23 @@ carpeta del repo si lo clonaron.
 
 ## El camino normal
 
+Todo sale en `listo/`, **dentro de la carpeta de los clips**: `clips/listo/reel.mp4`.
+
 ```bash
 python "$KIT/tools/reel.py" clips/ --solo-texto
 python "$KIT/tools/reel.py" clips/ --gancho "La primera frase en pantalla" --cta "Guárdalo"
 ```
 
-1. **`--solo-texto` primero.** Lee `listo/texto.txt`: cada frase con su número y lo que
-   se quitó. Corrige con `--dejar 4` o `--quitar 7,8`. Si la persona leyó un guion,
+1. **`--solo-texto` primero.** Lee `listo/texto.txt`: cada frase con su número, lo que
+   dura y lo que se quitó. Si una frase es basura (un número suelto, media palabra),
+   quítala: el motor no siempre la detecta. Corrige con `--dejar 4` o `--quitar 7,8`. Si la persona leyó un guion,
    pásalo con `--guion guion.txt` y se queda con la última toma de cada línea. Si oyó
    mal un nombre, arréglalo con `--corrige "red line=Redline; jeison=JSON"`.
 2. **El gancho:** máximo 9 palabras, la cifra o el resultado más concreto que **dijo**
    la persona. No lo inventes.
 3. **Escribe `apoyo.json`** en la carpeta de los clips. Busca una imagen para cada cosa
    concreta que se nombra. Detalle abajo.
-4. **Renderiza** en segundo plano: tarda unas 5 a 8 veces lo que dura el video.
+4. **Renderiza** en segundo plano: tarda unas 3 a 8 veces lo que dura el video.
 5. **Abre `listo/hoja.jpg` y mírala.** Si algo tapa la cara, se corta o se repite,
    corrige y vuelve a correr. La transcripción queda guardada.
 6. Reporta los números que imprimió, no los que esperabas.
@@ -43,7 +46,10 @@ python "$KIT/tools/reel.py" clips/ --gancho "La primera frase en pantalla" --cta
 ]
 ```
 
-`cuando` son palabras que se dicen en el video, tal como salen en `texto.txt`.
+`cuando` son palabras que se dicen en el video, tal como salen en `texto.txt`. La imagen
+entra en la primera de esas palabras: si la frase es corta, usa las primeras, o la imagen
+se verá sobre la frase siguiente. En los últimos 3 segundos va el botón de `--cta`, así
+que ahí una ventana sale sin `titulo`.
 
 | modo | qué se ve | úsalo para |
 |---|---|---|
@@ -60,7 +66,7 @@ python "$KIT/tools/reel.py" clips/ --gancho "La primera frase en pantalla" --cta
   para un precio, notificación para un mensaje. Si no pones `sonido`, el motor elige uno
   que va con la entrada.
 - Algo cambia en pantalla cada 2 o 3 segundos. El motor no lo obliga: mira en
-  `texto.txt` dónde queda un tramo largo sin nada y cúbrelo.
+  `texto.txt` qué frases largas quedan sin imagen y cúbrelas.
 
 ## Regla número uno
 
@@ -106,7 +112,9 @@ primera palabra de la segunda toma.
 ## Antes de entregar
 
 1. `verificar_reel.py` ya corrió dentro del motor. Si marcó algo, arréglalo.
-2. `python "$KIT/tools/arreglo.py" listo/reel.mp4` busca flashes.
+2. `python "$KIT/tools/arreglo.py" clips/listo/reel.mp4` busca flashes. Es más
+   sensible que el paso 1: en pantallas oscuras o juegos da falsas alarmas. Mira cada
+   segundo que marque con `--ver 12.4` antes de usar `--arreglar`.
 3. Mira `hoja.jpg`. Los números no ven una tarjeta encima de otra.
 4. Di duración, sonoridad, qué frases se quitaron y qué no pudiste comprobar.
 

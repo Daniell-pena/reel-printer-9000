@@ -97,7 +97,7 @@ Otras herramientas en `tools/`: `pantalla.py` captura una página web y resalta 
 
 ## Bueno saberlo
 
-- El render tarda unas 4 a 8 veces lo que dura el video, en una laptop normal sin tarjeta gráfica.
+- El render tarda unas 3 a 8 veces lo que dura el video, en una laptop normal sin tarjeta gráfica.
 - La transcripción corre en tu computadora. La primera vez descarga el modelo de voz.
 - Probado en Windows 11 con Python 3.12. En Mac y Linux debería funcionar, pero todavía no lo he probado.
 

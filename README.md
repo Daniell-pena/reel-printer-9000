@@ -97,7 +97,7 @@ Other tools in `tools/`: `pantalla.py` takes a screenshot of a web page and high
 
 ## Good to know
 
-- Rendering takes about 4 to 8 times the length of the video on a normal laptop with no graphics card.
+- Rendering takes about 3 to 8 times the length of the video on a normal laptop with no graphics card.
 - Transcription runs on your computer. The first run downloads the speech model.
 - Tested on Windows 11 with Python 3.12. Mac and Linux should work, but I have not tested them yet.
 - Tool messages and the inside guides are in Spanish. Claude answers in your language.

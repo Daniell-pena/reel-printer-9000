@@ -56,9 +56,10 @@ escriban un hex a mano si puedes ofrecer opciones.
 
 1. Escribe `mi-marca.json` en esta carpeta. Usa
    `${CLAUDE_PLUGIN_ROOT}/ejemplos/mi-marca.ejemplo.json` como
-   plantilla y respeta la forma de las llaves.
+   plantilla y respeta la forma de las llaves. `nombre` y `handle` pueden quedar vacíos;
+   nunca dejes los del ejemplo.
 2. Instala lo que falta: `python -m pip install -r
-   "${CLAUDE_PLUGIN_ROOT}/requirements.txt"`. Di antes qué vas a instalar.
+   "${CLAUDE_PLUGIN_ROOT}/requirements.txt"`. Di antes qué vas a instalar. Si ya está todo, sáltalo.
 3. Corre `python "${CLAUDE_PLUGIN_ROOT}/tools/verificar.py"`. Comprueba que ffmpeg responde, que las
    fuentes existen y que las librerías están.
 4. Enseña un resumen de tres líneas de lo que quedó configurado, y **un solo
