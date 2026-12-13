@@ -103,6 +103,6 @@ Otras herramientas en `tools/`: `pantalla.py` captura una página web y resalta 
 
 ## Licencia
 
-El código es [MIT](LICENSE). Los sonidos son CC0 ([lista](sonidos/LICENCIAS.txt)). Las letras usan la Open Font License.
+El código es [MIT](LICENSE). Los sonidos son CC0 o MIT ([lista](sonidos/LICENCIAS.txt)). Las letras usan la Open Font License.
 
 Hecho por [Daniel Pena](https://github.com/Daniell-pena).

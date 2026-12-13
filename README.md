@@ -104,6 +104,6 @@ Other tools in `tools/`: `pantalla.py` takes a screenshot of a web page and high
 
 ## License
 
-Code is [MIT](LICENSE). Sounds are CC0 ([list](sonidos/LICENCIAS.txt)). Fonts use the Open Font License.
+Code is [MIT](LICENSE). Sounds are CC0 or MIT ([list](sonidos/LICENCIAS.txt)). Fonts use the Open Font License.
 
 Made by [Daniel Pena](https://github.com/Daniell-pena).
