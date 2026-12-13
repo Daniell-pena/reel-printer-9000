@@ -29,7 +29,7 @@ Un reel entero se arma con cuatro formas. No inventes una quinta.
 
 ---
 
-## Plantilla B — la que hay que hacer bien
+## Plantilla B: la que hay que hacer bien
 
 Es la que da el look caro y la que casi nadie copia bien.
 
@@ -58,7 +58,7 @@ hace que el recorte de fondo salga sin halo. Sin eso, la plantilla B no funciona
 
 ---
 
-## Plantilla C — el screen recording
+## Plantilla C: el screen recording
 
 Nunca a sangre. Siempre una tarjeta flotando sobre una copia **borrosa y oscurecida
 del mismo screen recording**.

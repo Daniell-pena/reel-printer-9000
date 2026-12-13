@@ -1,0 +1,8 @@
+numpy>=1.26
+Pillow>=10
+faster-whisper>=1.0
+opencv-python-headless>=4.8,<5
+yt-dlp
+
+# Opcional, solo para tools/pantalla.py (capturas de paginas web):
+# playwright

@@ -1,1 +1,8 @@
-Pon aqui tus .ttf. El .gitignore no los sube.
+Fuentes que trae el kit, las dos con licencia SIL Open Font (OFL):
+
+  BigShoulders-Bold.ttf    titular    licencia en BigShoulders-OFL.txt
+  CrimsonPro-Italic.ttf    italica    licencia en CrimsonPro-OFL.txt
+
+Para usar otra, pon aqui tu .ttf (o junto a tu mi-marca.json) y apunta a ella en
+`tipografia`. El .gitignore no sube las tuyas: muchas fuentes no se pueden
+redistribuir.

@@ -9,15 +9,12 @@ El sonido es la mitad de la retención y casi nadie lo trabaja. Estas son las re
 **Algo tiene que pasar cada 3 segundos o menos:** un efecto, un corte duro, un zoom
 in o un zoom out. Es lo que sostiene la atención.
 
-**Y se verifica con un `assert`, no de palabra.** El script calcula el hueco más
-grande entre golpes y falla el build si pasa del límite de `mi-marca.json`:
+El motor no te obliga. Si montas a mano, ponle un `assert` a tu propio script:
 
 ```python
 peor = max(golpes[i+1] - golpes[i] for i in range(len(golpes)-1))
 assert peor <= GOLPE_MAX, f"hueco de {peor:.2f}s, el limite es {GOLPE_MAX}"
 ```
-
-Si no compila, no hay video. Esa es la diferencia entre decirlo y cumplirlo.
 
 ---
 
@@ -47,15 +44,24 @@ Si el gráfico baja y el sonido sube, se nota aunque nadie sepa explicar por qu�
 
 ---
 
-## Se sintetizan, no se descargan
+## La librería: 429 efectos que puedes usar
 
-`tools/sfx.py` los genera con numpy. Cero descargas, cero librerías de pago, cero
-problemas de licencia, y **suenan igual en todos tus videos**, que es lo que hace
-que se reconozcan como tuyos.
+Vienen en `sonidos/`, por categoría: clic, texto, imagen, transición, notificación,
+dinero, error, éxito y más. Los puedes usar en videos que cobras: licencias en
+[`sonidos/LICENCIAS.txt`](../../../sonidos/LICENCIAS.txt).
 
 ```bash
-python tools/sfx.py     # los escribe en la carpeta del proyecto
+python tools/sonidos.py            # lista las categorías
 ```
+
+En `apoyo.json` pones la categoría (`"sonido": "dinero"`) y el motor elige un archivo
+que no haya sonado ya en ese video. Su pico queda 9 dB debajo del nivel medio de la voz.
+
+**No uses** glitch, risers ni golpes graves encima de la voz, ni nada antes de 0.3 s.
+
+## O los haces con código
+
+`tools/sfx.py` los genera con numpy, por si quieres un sonido propio.
 
 Un efecto sintetizado es una envolvente más un contenido espectral:
 - **whoosh**: ruido rosa con un filtro pasa banda que barre, envolvente rápida
@@ -80,11 +86,11 @@ Si la escuchas conscientemente, está muy alta.
 **Ojo con el audio del carrete:** si la música tiene derechos, Instagram te puede
 silenciar el video o limitar el alcance sin avisar. Para Reels es más seguro poner
 el video **sin música** y elegir el audio dentro de Instagram, que además te mete en
-el carrusel de ese audio. Por eso el pipeline saca siempre **dos versiones**:
+el carrusel de ese audio. Por eso el motor saca siempre **dos versiones**:
 
 ```
-mi-reel-FINAL.mp4              con música
-mi-reel-FINAL-sinmusica.mp4    para subir y ponerle audio en la app
+reel.mp4               con música
+reel-sin-musica.mp4    para subir y ponerle audio en la app
 ```
 
 ---
@@ -108,6 +114,3 @@ python tools/verificar_reel.py salida.mp4 subs.ass
 
 Te dice el LUFS real, el true peak y el sample rate. **Reporta lo que midió**, no
 lo que esperabas.
-
-Y el hueco entre golpes míralo tú: si el `assert` no está puesto en tu montaje, la
-regla de los 3 segundos es solo una intención.

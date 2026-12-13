@@ -1,20 +1,10 @@
 {
   "name": "reel-printer-9000",
-  "version": "0.1.0",
-  "description": "Edita Reels y TikToks como un profesional sin saber nada de edicion. Corte por voz, tone map por clip, subtitulos que no se apilan, graficos de vidrio, efectos y audio nivelado, en una sola pasada de ffmpeg.",
-  "author": {
-    "name": "Daniel Pena"
-  },
-  "homepage": "https://github.com/daniell-pena/reel-printer-9000",
+  "version": "1.0.0",
+  "description": "Turns raw phone clips into a finished Reel, TikTok or Short: cuts on your voice, fixes HDR color, adds subtitles, windows with your screenshots, sounds and music, and checks the result. / De tus clips crudos a un reel terminado, con un comando.",
+  "author": { "name": "Daniel Pena", "url": "https://github.com/Daniell-pena" },
+  "homepage": "https://github.com/Daniell-pena/reel-printer-9000",
+  "repository": "https://github.com/Daniell-pena/reel-printer-9000",
   "license": "MIT",
-  "keywords": [
-    "reels",
-    "tiktok",
-    "video",
-    "ffmpeg",
-    "viral",
-    "contenido",
-    "marca-personal",
-    "shorts"
-  ]
+  "keywords": ["reels", "tiktok", "shorts", "video", "ffmpeg", "subtitles", "subtitulos", "contenido"]
 }

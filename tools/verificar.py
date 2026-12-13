@@ -35,22 +35,22 @@ if sys.version_info < (3, 10):
 else:
     ok(f"Python {sys.version_info.major}.{sys.version_info.minor}")
 
-for mod in ("numpy", "PIL", "yt_dlp"):
+for mod in ("numpy", "PIL", "cv2", "faster_whisper", "yt_dlp"):
     try:
         __import__(mod)
         ok(f"{mod} instalado")
     except ImportError:
-        mal(f"falta {mod}  ->  pip install numpy Pillow yt-dlp")
+        mal(f"falta {mod}  ->  pip install -r requirements.txt")
 
 # --- config y binarios -------------------------------------------------------
 try:
-    from config import CFG, FFMPEG, FFPROBE, RAIZ, ES_EJEMPLO, fuente
+    from config import CFG, FFMPEG, FFPROBE, RUTA_MARCA, ES_EJEMPLO, fuente
 except SystemExit as e:
     print(f"  FALLA {e}")
     raise SystemExit(1)
 
-if os.path.exists(os.path.join(RAIZ, "mi-marca.json")):
-    ok("mi-marca.json encontrado")
+if not ES_EJEMPLO:
+    ok(f"tu marca: {RUTA_MARCA}")
 else:
     aviso("no hay mi-marca.json todavia, se esta usando el ejemplo. Corre /setup")
 
@@ -66,15 +66,28 @@ for nombre, ruta in (("ffmpeg", FFMPEG), ("ffprobe", FFPROBE)):
             f"Si ffprobe si corre y ffmpeg no, es el antivirus o Application Control. "
             f"Pon otra ruta en binarios.ffmpeg")
 
+def lista(que):
+    r = subprocess.run([FFMPEG, "-hide_banner", que], capture_output=True, text=True, timeout=30)
+    return set(r.stdout.split())
+
+
+try:
+    faltan = {"subtitles", "zscale", "tonemap", "loudnorm", "zoompan"} - lista("-filters")
+    faltan |= {"libx264"} - lista("-encoders")
+    if faltan:
+        mal(f"tu ffmpeg viene recortado, le falta: {', '.join(sorted(faltan))}. Instala una version completa")
+    else:
+        ok("ffmpeg trae todo lo que usa el motor")
+except Exception:
+    pass                                    # ya salio arriba que no corre
+
 # --- fuentes -----------------------------------------------------------------
 for rol in ("titular", "italica"):
     try:
         fam, ruta = fuente(rol)
         ok(f"fuente {rol}: {fam}")
     except SystemExit as e:
-        # Con la config de ejemplo las fuentes todavia no existen: es normal,
-        # /setup las resuelve. Solo es un fallo real si ya hay mi-marca.json.
-        (aviso if ES_EJEMPLO else mal)(" ".join(str(e).split()))
+        mal(" ".join(str(e).split()))
 
 # --- marca -------------------------------------------------------------------
 acento = (CFG.get("color") or {}).get("acento")

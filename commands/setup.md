@@ -7,9 +7,13 @@ description: Configura el kit con tu marca. Se corre una sola vez.
 Vas a configurar este kit para la marca de quien lo está usando. **No asumas nada
 del autor original del repo.** Todo sale de las respuestas de esta persona.
 
+El kit está en `${CLAUDE_PLUGIN_ROOT}`. Si esa ruta sale vacía, es la carpeta del repo.
+`mi-marca.json` se guarda en **la carpeta donde la persona trabaja**, no dentro del
+plugin: ahí se borraría al actualizarlo.
+
 ## Antes de preguntar
 
-1. Si ya existe `mi-marca.json` en la raíz, léelo y di qué hay configurado. Pregunta
+1. Si ya existe `mi-marca.json` en esta carpeta, léelo y di qué hay configurado. Pregunta
    si quiere cambiar algo en vez de empezar de cero.
 2. Mira si el proyecto ya tiene identidad de la que puedas sacar valores: un
    `tailwind.config`, un `theme.css`, un `brand/` o un logo. Si encuentras colores o
@@ -28,12 +32,12 @@ escriban un hex a mano si puedes ofrecer opciones.
 2. **Fondo: oscuro o claro.** Ofrece los dos y explica que el sistema alterna entre
    ambos dentro del mismo video, uno para código y terminal, otro para diagramas.
 
-3. **Tus dos tipografías.** Necesitas exactamente dos:
+3. **Tus dos tipografías.** El kit ya trae un par listo (Big Shoulders y
+   Crimson Pro, las dos libres). Ofrécelo primero. Si quiere las suyas, son dos:
    - una **sans negra** para datos, nombres y cifras
    - una **serif itálica** para conectores y respiros
 
-   Alternan de frase en frase. Si no tiene ninguna, ofrécele un par gratis de Google
-   Fonts y descárgalas a `fonts/`. Si te da nombres, **verifica que el archivo exista**
+   Si te da nombres, **verifica que el archivo exista**
    antes de guardarlo: si libass no encuentra la fuente, sustituye por la del sistema
    sin avisar y el video sale con otra tipografía.
 
@@ -50,12 +54,13 @@ escriban un hex a mano si puedes ofrecer opciones.
 
 ## Después de preguntar
 
-1. Escribe `mi-marca.json` en la raíz. Usa `ejemplos/mi-marca.ejemplo.json` como
+1. Escribe `mi-marca.json` en esta carpeta. Usa
+   `${CLAUDE_PLUGIN_ROOT}/ejemplos/mi-marca.ejemplo.json` como
    plantilla y respeta la forma de las llaves.
-2. Añade `mi-marca.json` al `.gitignore` si el usuario va a hacer fork y no quiere
-   publicar su config.
-3. Corre `python tools/verificar.py`. Comprueba que ffmpeg responde, que las fuentes
-   existen y que numpy y Pillow están instalados.
+2. Instala lo que falta: `python -m pip install -r
+   "${CLAUDE_PLUGIN_ROOT}/requirements.txt"`. Di antes qué vas a instalar.
+3. Corre `python "${CLAUDE_PLUGIN_ROOT}/tools/verificar.py"`. Comprueba que ffmpeg responde, que las
+   fuentes existen y que las librerías están.
 4. Enseña un resumen de tres líneas de lo que quedó configurado, y **un solo
    siguiente paso**: `/reel <carpeta con tus clips>`.
 

@@ -1,33 +1,36 @@
 {
-  "_comentario": "Copia este archivo a la raiz como mi-marca.json, o deja que /setup lo escriba por ti.",
+  "_comentario": "Copia este archivo como mi-marca.json en la carpeta donde trabajas, o deja que /setup lo escriba por ti.",
 
   "marca": {
     "nombre": "Tu Nombre",
     "handle": "@tu_cuenta",
     "idioma": "es",
-    "voz": "Casual, directo, sin buzzwords. Frases cortas. Nada de emoji."
+    "voz": "Casual y directo. Frases cortas. Nada de emoji."
   },
 
   "color": {
-    "acento": "#E8944A",
-    "fondo_oscuro": "#0A0A0A",
-    "fondo_claro": "#FAF8F4",
+    "acento": "#FFCB1F",
+    "acento_2": "#E5264A",
+    "fondo_oscuro": "#12352F",
+    "fondo_claro": "#F3F7EE",
     "texto": "#FFFFFF",
-    "_nota": "Si el video habla de una app concreta, el acento del video pasa a ser el color oficial de esa app. El acento de aqui es el tuyo, para cuando el video es sobre ti."
+    "_nota": "acento pinta la palabra que suena, el boton y el cierre. acento_2 es la raya de la tarjeta de gancho. Si el video habla de una app concreta, usa el color de esa app."
   },
 
   "tipografia": {
-    "titular": { "familia": "Anton", "archivo": "fonts/Anton-Regular.ttf" },
-    "italica": { "familia": "Playfair Display Italic", "archivo": "fonts/PlayfairDisplay-Italic.ttf" },
-    "_nota": "Dos y solo dos: una sans negra para los datos y una serif italica para los conectores. Alternan de frase en frase."
+    "titular": { "familia": "Big Shoulders", "archivo": "fonts/BigShoulders-Bold.ttf" },
+    "italica": { "familia": "Crimson Pro", "archivo": "fonts/CrimsonPro-Italic.ttf" },
+    "_nota": "Dos y solo dos: una negra para titulares y subtitulos, una serif italica para el cierre. Las dos vienen con el kit."
   },
 
   "subtitulos": {
-    "tamano_px": 112,
-    "margen_inferior_px": 300,
-    "max_caracteres_linea": 14,
+    "tamano_px": 118,
+    "margen_inferior_px": 420,
+    "max_caracteres_linea": 16,
     "max_lineas": 2,
-    "palabras_por_pantalla": [3, 5]
+    "palabras_por_pantalla": [3, 5],
+    "resaltar_palabra": true,
+    "mayusculas": false
   },
 
   "video": {
@@ -40,6 +43,20 @@
     "true_peak_db": -1.0
   },
 
+  "reel": {
+    "modelo_whisper": "small",
+    "pausa_maxima_s": 0.4,
+    "gancho_segundos": 4,
+    "gancho_y": 300,
+    "cta": "",
+    "cierre": [],
+    "musica": "suave",
+    "volumen_musica_db": -24,
+    "efectos": true,
+    "acercar": 1.0,
+    "_nota": "Los valores por defecto de tools/reel.py. modelo_whisper: base es mas rapido, medium entiende mejor. musica: suave, no, o la ruta a tu archivo. acercar: 1.06 alterna el encuadre en cada corte."
+  },
+
   "binarios": {
     "ffmpeg": "",
     "ffprobe": "",
@@ -47,8 +64,8 @@
   },
 
   "publicacion": {
-    "cta": "Comenta \"EDITOR\" y te mando el repo.",
-    "hashtags": ["#claudecode", "#automatizacion", "#contenido", "#ia", "#dev"],
+    "cta": "Comenta \"GUIA\" y te la mando.",
+    "hashtags": ["#reels", "#edicion", "#contenido"],
     "colaboradores": []
   }
 }

@@ -23,8 +23,7 @@ Plantilla lista: [`plantillas/graficos/vidrio.html`](../../../plantillas/grafico
 Necesita **tres capas**, y las tres importan:
 ```css
 backdrop-filter: blur(28px) saturate(150%);          /* 1. desenfoca lo de atrás */
-background: linear-gradient(160deg,
-  rgba(255,255,255,.16), rgba(255,255,255,.06));     /* 2. le da cuerpo */
+background: rgba(255,255,255,.11);                   /* 2. le da cuerpo */
 box-shadow:
   0 24px 60px rgba(0,0,0,.45),
   inset 0 1px 0 rgba(255,255,255,.45),               /* 3. el canto de arriba */

@@ -2,6 +2,9 @@ mi-marca.json
 proyectos/
 fonts/*.ttf
 fonts/*.otf
+!fonts/BigShoulders-Bold.ttf
+!fonts/CrimsonPro-Italic.ttf
+.venv/
 __pycache__/
 *.pyc
 .DS_Store

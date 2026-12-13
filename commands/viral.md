@@ -8,13 +8,13 @@ argument-hint: <archivo de urls | url suelta | perfil>
 Nunca describas un formato que no hayas medido.
 
 1. Si `$ARGUMENTS` es un archivo con URLs:
-   `python tools/viral.py enriquecer $ARGUMENTS virales.csv`
+   `python "${CLAUDE_PLUGIN_ROOT}/tools/viral.py" enriquecer $ARGUMENTS virales.csv`
 2. Si es una URL suelta y quieres estudiarla:
-   `python tools/viral.py bajar $ARGUMENTS`
+   `python "${CLAUDE_PLUGIN_ROOT}/tools/viral.py" bajar $ARGUMENTS`
    Luego **sacale cuadros con ffmpeg y miralos**. Asi se saca un formato: midiendo
    donde va la cara, donde el grafico, cada cuanto cambia el plano, que color usa.
 3. Si necesitas descubrir videos de un perfil o hashtag:
-   `python tools/viral.py apify instagram <cuenta> 30`
+   `python "${CLAUDE_PLUGIN_ROOT}/tools/viral.py" apify instagram <cuenta> 30`
    Cuesta creditos de Apify. Si la cuenta esta bloqueada, el script te lo dice.
 
 ## Que se puede sacar gratis, probado

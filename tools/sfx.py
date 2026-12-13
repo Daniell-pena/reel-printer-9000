@@ -1,48 +1,30 @@
 """
-Efectos de sonido sintetizados con numpy. Cero descargas.
+Efectos de sonido y cama musical sintetizados con numpy, en estereo y a 48 kHz.
+Cero descargas y cero licencias: cada sonido se calcula aqui.
 
-PORTADO desde el pipeline original. Las rutas de maquina salen de config.py.
+    python tools/sfx.py [carpeta]        escribe los .wav para oirlos sueltos
 
-TODAVIA ESPECIFICO DEL PROYECTO (mover a proyectos/<nombre>/proyecto.json):
-  - ninguno. Este archivo ya es generico.
+`reel.py` los usa directo, sin pasar por disco.
+
+Cada uno lleva lo que hace que suene real: un transitorio de ataque, parciales
+inarmonicos en la campana y una progresion de acordes en la cama. Todo se filtra
+por arriba para que acompane a la voz y no compita con ella.
 """
-import os, sys
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from config import FFMPEG, FFPROBE, RAIZ, base_de   # noqa: F401
-
-BASE = base_de(os.environ.get("PROYECTO", "mi-reel"))
-OUT = os.path.join(BASE, "sfx")
-os.makedirs(OUT, exist_ok=True)
-
-"""Sintetiza los efectos y la cama musical del reel, en estereo y a 48 kHz.
-
-Los que venian del reel-02 estan sordos. Medido, el 99.5% de su energia cae por
-debajo de:
-
-    pop     1266 Hz      un golpe sin chasquido, sin ataque
-    chime   1828 Hz      un tono casi puro, sin brillo de campana
-    music   1031 Hz      un zumbido grave, no musica
-
-Aqui se hacen con lo que les falta: transitorio de ataque real, parciales
-inarmonicos en la campana, y una progresion de acordes de verdad en la cama.
-Warm, no estridente: todo se filtra por arriba, porque Daniel los quiere
-"warm no fuertes".
-
-    python growth/tools/tanda1_sfx.py
-"""
-import os, wave
+import os
+import sys
+import wave
 
 import numpy as np
 
 SR = 48000
 
 
-def guardar(nombre, izq, der=None):
+def guardar(carpeta, nombre, izq, der=None):
     """Escribe estereo 16 bits, normalizado con algo de aire para no saturar."""
     der = izq if der is None else der
     a = np.stack([izq, der], 1)
     a = a / max(np.abs(a).max(), 1e-9) * 0.89
-    with wave.open(f"{OUT}/{nombre}.wav", "w") as f:
+    with wave.open(os.path.join(carpeta, f"{nombre}.wav"), "w") as f:
         f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR)
         f.writeframes((a * 32767).astype(np.int16).tobytes())
     return a
@@ -78,7 +60,7 @@ def whoosh(dur=0.52):
 
 
 def pop(dur=0.20):
-    """Chasquido de ataque + cuerpo con caida de tono. Lo que le faltaba al viejo."""
+    """Chasquido de ataque + cuerpo con caida de tono."""
     x = t(dur)
     ataque = banda(np.random.default_rng(3).normal(0, 1, len(x)), 1800, 9000)
     ataque *= np.exp(-x * 420)                          # 2 ms y fuera
@@ -114,7 +96,7 @@ def chime(dur=1.6):
 
 
 def raya(dur=0.34):
-    """La tachadura del reel 2: un roce que va de izquierda a derecha.
+    """Una tachadura: un roce que va de izquierda a derecha.
 
     Es ruido de banda estrecha con el centro subiendo, mas corto y mas seco que el
     whoosh. Suena a raya de marcador, no a viento, porque eso es lo que hace el
@@ -131,7 +113,7 @@ def raya(dur=0.34):
 
 
 def baja(dur=0.9):
-    """El apagon: seis luces que se apagan. Un tono que CAE, no que sube.
+    """Un apagon. Un tono que CAE, no que sube.
 
     Va con dos voces separadas una quinta para que no suene a sirena de dibujo
     animado, y todo por debajo de 3 kHz: es un sonido de peso, no de brillo."""
@@ -148,7 +130,7 @@ def musica(dur=24.0, bpm=88):
     """Cama tibia con progresion real: Fmaj7 - Cmaj7 - Am7 - G, dos vueltas.
 
     Pad de voces desafinadas entre si (eso da el ancho), bajo, y un arpegio muy
-    bajito que marca el pulso sin robar atencion a su voz."""
+    bajito que marca el pulso sin robar atencion a la voz."""
     x = t(dur)
     compas = 4 * 60 / bpm
     acordes = [[349.23, 440.00, 523.25, 659.25],        # Fmaj7
@@ -187,13 +169,14 @@ def musica(dur=24.0, bpm=88):
 
 
 def main():
-    os.makedirs(OUT, exist_ok=True)
+    carpeta = sys.argv[1] if len(sys.argv) > 1 else "sfx"
+    os.makedirs(carpeta, exist_ok=True)
     hechos = [("whoosh", whoosh()), ("pop", pop()), ("click", click()),
               ("chime", chime()), ("raya", raya()), ("baja", baja()),
-              ("music", musica())]
+              ("musica", musica())]
     print("  archivo      dur    99.5% de energia bajo   ancho estereo")
     for nombre, (l, r) in hechos:
-        a = guardar(nombre, l, r)
+        a = guardar(carpeta, nombre, l, r)
         m = a.mean(1)
         X = np.abs(np.fft.rfft(m * np.hanning(len(m))))
         f = np.fft.rfftfreq(len(m), 1 / SR)

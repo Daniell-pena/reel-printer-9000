@@ -1,0 +1,13 @@
+{
+  "name": "reel-printer",
+  "owner": { "name": "Daniel Pena" },
+  "description": "Reel Printer 9000: raw phone clips in, finished reel out.",
+  "plugins": [
+    {
+      "name": "reel-printer-9000",
+      "source": "./",
+      "description": "Raw phone clips in, finished Reel, TikTok or Short out.",
+      "category": "media"
+    }
+  ]
+}

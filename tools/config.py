@@ -4,7 +4,14 @@ aqui, nunca de una constante dentro de un script.
 
     from config import CFG, FFMPEG, FFPROBE, base_de
 
-`mi-marca.json` lo escribe /setup. Si no existe, se usa el ejemplo.
+`mi-marca.json` lo escribe /setup. Se busca en este orden:
+  1. la ruta de la variable REEL_MARCA
+  2. la carpeta donde estas trabajando
+  3. la carpeta del kit
+Si no hay ninguno, se usa el ejemplo.
+
+La 2 importa cuando el kit esta instalado como plugin: su carpeta se borra en
+cada actualizacion, asi que tu marca tiene que vivir fuera de ella.
 """
 import json
 import os
@@ -13,24 +20,28 @@ import sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-
 ES_EJEMPLO = False
+RUTA_MARCA = ""
 
 
 def _cargar():
-    global ES_EJEMPLO
-    propio = os.path.join(RAIZ, "mi-marca.json")
-    ejemplo = os.path.join(RAIZ, "ejemplos", "mi-marca.ejemplo.json")
-    if os.path.exists(propio):
-        ruta = propio
-    elif os.path.exists(ejemplo):
-        ruta = ejemplo
+    global ES_EJEMPLO, RUTA_MARCA
+    puesta = os.environ.get("REEL_MARCA", "")
+    if puesta and not os.path.exists(puesta):
+        raise SystemExit(f"[config] REEL_MARCA apunta a {puesta} y no existe.")
+    for ruta in (puesta, os.path.join(os.getcwd(), "mi-marca.json"),
+                 os.path.join(RAIZ, "mi-marca.json")):
+        if ruta and os.path.exists(ruta):
+            RUTA_MARCA = os.path.abspath(ruta)
+            break
+    else:
+        RUTA_MARCA = os.path.join(RAIZ, "ejemplos", "mi-marca.ejemplo.json")
         ES_EJEMPLO = True
+        if not os.path.exists(RUTA_MARCA):
+            raise SystemExit("No encuentro mi-marca.json ni el ejemplo. Corre /setup.")
         print("[config] no hay mi-marca.json, usando el ejemplo. Corre /setup.",
               file=sys.stderr)
-    else:
-        raise SystemExit("No encuentro mi-marca.json ni el ejemplo. Corre /setup.")
-    with open(ruta, encoding="utf-8") as f:
+    with open(RUTA_MARCA, encoding="utf-8-sig") as f:
         return json.load(f)
 
 
@@ -76,6 +87,9 @@ COLOR = CFG.get("color", {})
 TIPO = CFG.get("tipografia", {})
 SUBS = CFG.get("subtitulos", {})
 
+# donde se guardan los proyectos: junto a tu mi-marca.json
+TRABAJO = os.getcwd() if ES_EJEMPLO else os.path.dirname(RUTA_MARCA)
+
 
 def fuente(rol):
     """Devuelve (familia, ruta_absoluta) de 'titular' o 'italica'.
@@ -88,9 +102,14 @@ def fuente(rol):
     archivo = d.get("archivo", "")
     if not familia:
         raise SystemExit(f"[config] falta tipografia.{rol} en mi-marca.json")
-    ruta = os.path.normpath(
-        archivo if os.path.isabs(archivo) else os.path.join(RAIZ, archivo))
-    if not os.path.exists(ruta):
+    if os.path.isabs(archivo):
+        opciones = [archivo]
+    else:  # primero junto a tu marca, luego las que trae el kit
+        opciones = [os.path.join(os.path.dirname(RUTA_MARCA), archivo),
+                    os.path.join(RAIZ, archivo)]
+    ruta = next((os.path.normpath(o) for o in opciones if os.path.isfile(o)), None)
+    if ruta is None:
+        ruta = os.path.normpath(opciones[-1])
         raise SystemExit(
             f"[config] la fuente '{familia}' apunta a {ruta} y no existe.\n"
             f"          libass la sustituiria en silencio. Arreglalo antes de renderizar."
@@ -100,7 +119,7 @@ def fuente(rol):
 
 def base_de(proyecto):
     """Carpeta de trabajo de un proyecto de video. Se crea si no existe."""
-    ruta = proyecto if os.path.isabs(proyecto) else os.path.join(RAIZ, "proyectos", proyecto)
+    ruta = proyecto if os.path.isabs(proyecto) else os.path.join(TRABAJO, "proyectos", proyecto)
     os.makedirs(ruta, exist_ok=True)
     return ruta
 

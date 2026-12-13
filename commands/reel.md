@@ -5,19 +5,17 @@ argument-hint: <carpeta con tus clips>
 
 # /reel $ARGUMENTS
 
-Antes de nada, reformula lo que te pidieron en un brief corto: objetivo, material,
-restricciones, entregable y como se sabe que quedo bien. Ejecuta contra el brief, no
-contra el texto crudo.
+El kit está en `${CLAUDE_PLUGIN_ROOT}`. Si esa ruta sale vacía, es la carpeta del repo.
 
-1. Lee `mi-marca.json`. Si no existe, di que hay que correr `/setup` y para.
-2. Carga el skill **reel** y aplicalo entero. No re-deduzcas sus reglas.
-3. Mira los clips de `$ARGUMENTS`: duracion, resolucion y `color_transfer` de cada
-   uno. **El tone map va por clip.**
-4. Transcribe, corrige el offset de Whisper por RMS, y corta.
-5. Monta: encuadre, match cut, graficos, subtitulos, efectos, audio.
-6. Render en **una sola pasada**.
-7. Corre `python tools/verificar_reel.py <salida> <subs.ass>` y **reporta lo que
-   midio**, no lo que crees.
-8. Saca frames de cada corte y miralos antes de decir que quedo bien.
+1. Si no hay `mi-marca.json` en esta carpeta, dilo y ofrece `/setup`. Puedes seguir con
+   la marca de ejemplo si la persona solo quiere probar.
+2. Carga el skill **reel**.
+3. Corre `python "${CLAUDE_PLUGIN_ROOT}/tools/reel.py" "$ARGUMENTS" --solo-texto` y lee
+   `listo/texto.txt`.
+4. Enseña qué frases se quitaron, propón el gancho y di qué imágenes o pantallas harían
+   falta. Si ya hay imágenes en la carpeta, escribe `apoyo.json` con ellas.
+5. Renderiza en segundo plano con `--gancho` y `--cta`.
+6. Abre `listo/hoja.jpg` y mírala antes de decir que quedó bien.
+7. Entrega la ruta del video y los números que midió el motor.
 
-Solo lo que te pidieron. Sin filtros, sin grade, sin funciones extra.
+Solo lo que te pidieron. Sin filtros ni funciones extra. No publiques nada.
