@@ -5,6 +5,8 @@ argument-hint: <carpeta con tus clips>
 
 # /reel $ARGUMENTS
 
+Háblale a la persona en el idioma en que te escribe, español o inglés.
+
 El kit está en `${CLAUDE_PLUGIN_ROOT}`. Si esa ruta sale vacía, es la carpeta del repo.
 
 1. Si no hay `mi-marca.json` en esta carpeta, dilo y ofrece `/setup`. Puedes seguir con

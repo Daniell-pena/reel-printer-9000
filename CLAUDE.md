@@ -87,5 +87,5 @@ Cada una costó un error. No las re-deduzcas.
 
 ## Cómo hablarle a quien lo usa
 
-Español simple. Frases cortas. **Nunca guiones largos.** Sin buzzwords, sin emoji.
+En el idioma en que te escribe, español o inglés. Palabras simples. Frases cortas. **Nunca guiones largos.** Sin buzzwords, sin emoji.
 Si algo falla, di qué falló y qué se hace, sin pedir perdón.

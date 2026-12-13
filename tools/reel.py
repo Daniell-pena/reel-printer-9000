@@ -34,6 +34,9 @@ salen de la libreria: python tools/sonidos.py
 
 --guion guion.txt: si leiste un texto, una frase por linea, se queda con la ultima
 toma de cada linea y quita lo que no estaba escrito.
+
+--corrige "red line=Redline": arregla en los subtitulos lo que se oyo mal. Corre
+primero --solo-texto, mira como quedo escrito y corrige lo que haga falta.
 """
 import argparse
 import json
@@ -94,13 +97,49 @@ def probe(p):
     rot = next((int(d["rotation"]) for d in v.get("side_data_list", []) if "rotation" in d), 0)
     if abs(rot) == 90:
         w, h = h, w
-    return {"w": w, "h": h, "dur": float(j["format"]["duration"]),
+    return {"w": w, "h": h, "dur": float(j["format"].get("duration") or 0),
             "hdr": v.get("color_transfer") in ("arib-std-b67", "smpte2084"),
             "audio": any(s["codec_type"] == "audio" for s in j["streams"])}
 
 
 # ------------------------------------------------------- 1. transcripcion ----
 _MODELO = None
+
+
+CORRIGE = []        # [(["red", "line"], ["Redline"])], sale de --corrige
+
+
+def leer_corrige(texto):
+    """"red line=Redline; jeison=JSON" a pares (lo que oyo, lo que va)."""
+    for par in filter(str.strip, (texto or "").split(";")):
+        mal, _, bien = par.partition("=")
+        mal, bien = [x for x in map(norm, mal.split()) if x], bien.split()
+        if not mal or not bien:
+            raise SystemExit(f"--corrige va asi: \"mal=bien; mal=bien\". No entiendo: {par.strip()}")
+        CORRIGE.append((mal, bien))
+
+
+def corregir(pal):
+    """Cambia lo que Whisper oyo mal y reparte el tiempo entre las palabras nuevas."""
+    for mal, bien in CORRIGE:
+        i = 0
+        while i <= len(pal) - len(mal):
+            trozo = pal[i:i + len(mal)]
+            if [norm(p[0]) for p in trozo] != mal:
+                i += 1
+                continue
+            a, z, letras = trozo[0][1], trozo[-1][2], sum(map(len, bien))
+            signo = re.search(r"[.,;:?!…]*$", trozo[-1][0]).group()
+            nuevas, van = [], 0
+            for w in bien:
+                ini = a + (z - a) * van / letras
+                van += len(w)
+                nuevas.append([w, round(ini, 3), round(a + (z - a) * van / letras, 3)])
+            if not re.search(r"[.,;:?!…]$", bien[-1]):
+                nuevas[-1][0] += signo
+            pal[i:i + len(mal)] = nuevas
+            i += len(nuevas)
+    return pal
 
 
 def transcribir(clip, idioma, cache):
@@ -110,7 +149,7 @@ def transcribir(clip, idioma, cache):
     clave = re.sub(r"[^\w.-]", "_", f"{clip.name}-{st.st_size}-{int(st.st_mtime)}-{modelo}-{idioma}")
     guardado = pathlib.Path(cache) / (clave + ".json")
     if guardado.exists():
-        return json.loads(guardado.read_text(encoding="utf-8"))
+        return corregir(json.loads(guardado.read_text(encoding="utf-8")))
     global _MODELO
     if _MODELO is None:
         try:
@@ -137,7 +176,7 @@ def transcribir(clip, idioma, cache):
         fin = len(audio) / 16000
         pal = [[p, round(min(fin, a + corre), 3), round(min(fin, z + corre), 3)] for p, a, z in pal]
     guardado.write_text(json.dumps(pal, ensure_ascii=False), encoding="utf-8")
-    return pal
+    return corregir(pal)
 
 
 def energia(clip):
@@ -440,7 +479,7 @@ def bloques_de(pal):
     salen, cur = [], []
     for p in pal:
         if cur and (len(cur) >= maxp or len(lineas(cur + [p])) > maxl or termina(cur[-1][0])
-                    or p[1] - cur[-1][2] > 0.6):
+                    or len(cur[-1]) > 3 or p[1] - cur[-1][2] > 0.6):
             salen.append(lineas(cur))
             cur = []
         cur.append(p)
@@ -456,8 +495,9 @@ def reloj(t, base=100):
     return f"{h:02d}:{m:02d}:{s:02d},{r:03d}" if base == 1000 else f"{h}:{m:02d}:{s:02d}.{r:02d}"
 
 
-def escribir_subs(pal, ass, srt, total, margen, zonas=()):
+def escribir_subs(pal, ass, srt, total, margen, zonas=(), cajas=()):
     """zonas = [(a, b, margen)]: ratos con otro margen, porque la persona esta en otro sitio.
+    cajas = [(a, b)]: ratos con recuadro detras, porque el fondo puede tener letras.
     Cada linea termina EXACTAMENTE donde empieza la siguiente. Si se solapan,
     libass apila en vez de sustituir y la frase se lee al reves."""
     def color(h):
@@ -493,11 +533,14 @@ def escribir_subs(pal, ass, srt, total, margen, zonas=()):
                     fila.append(t)
                     n += 1
                 filas.append(" ".join(fila))
-            raya = [cortes[k]] + [x for q in zonas for x in q[:2] if cortes[k] < x < cortes[k + 1]] + [cortes[k + 1]]
+            raya = sorted({cortes[k], cortes[k + 1],
+                           *(x for q in (*zonas, *cajas) for x in q[:2] if cortes[k] < x < cortes[k + 1])})
             for x, y in zip(raya, raya[1:]):
                 if reloj(x) != reloj(y):
                     m = next((q[2] for q in zonas if q[0] <= (x + y) / 2 < q[1]), 0)
-                    eventos.append(f"Dialogue: 0,{reloj(x)},{reloj(y)},S,,0,0,{m},," + "\\N".join(filas))
+                    en_zona = any(q[0] <= (x + y) / 2 < q[1] for q in zonas)
+                    estilo = "C" if not en_zona and any(q[0] <= (x + y) / 2 < q[1] for q in cajas) else "S"
+                    eventos.append(f"Dialogue: 0,{reloj(x)},{reloj(y)},{estilo},,0,0,{m},," + "\\N".join(filas))
     ass.write_text(
         f"[Script Info]\nScriptType: v4.00+\nPlayResX: {W}\nPlayResY: {H}\nWrapStyle: 2\n"
         "ScaledBorderAndShadow: yes\n\n[V4+ Styles]\n"
@@ -505,7 +548,9 @@ def escribir_subs(pal, ass, srt, total, margen, zonas=()):
         "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, "
         "Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
         f"Style: S,{fuente('titular')[0]},{SUBS.get('tamano_px', 118)},{blanco},{blanco},&H00101010,"
-        f"&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,60,60,{margen},1\n\n"
+        f"&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,60,60,{margen},1\n"
+        f"Style: C,{fuente('titular')[0]},{SUBS.get('tamano_px', 118)},{blanco},{blanco},&H00101010,"
+        f"&H00101010,-1,0,0,0,100,100,0,0,3,16,0,2,60,60,{margen},1\n\n"
         "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
         + "\n".join(eventos) + "\n", encoding="utf-8")
     srt.write_text("\n".join(srts), encoding="utf-8")
@@ -581,16 +626,20 @@ def pintar_ventanas(apoyo, tmp):
         if x["modo"] not in ("ventana", "escena"):
             continue
         n = round((x["b"] - x["a"]) * FPS)
-        arriba = 350 if x["titulo"] else 240
+        arriba = 450 if x.get("boton") else 350 if x["titulo"] else 240
         if x["modo"] == "ventana":
             alto = ZONA_VENTANA
             subs = int(SUBS.get("tamano_px", 118) * SUBS.get("max_lineas", 2) * 1.05)
             caja = (arriba, max(260, ZONA_VENTANA - 10 - subs - 24 - arriba))
         else:
-            alto, caja = H, (440, 700)
+            alto, caja = H, (450, 700)
+        i = probe(x["archivo"])                         # una captura ancha se ve entera, no recortada
+        justo = max(260, round(ventana.VENTANA_W * i["h"] / i["w"]))
+        if justo < caja[1]:
+            caja = (caja[0] + (0 if x["modo"] == "ventana" else (caja[1] - justo) // 2), justo)
         sale = tmp / f"ventana{k}.mp4"
         color = ventana.fondos(COLOR)
-        tonemap = TONEMAP_HDR + "," if not x["imagen"] and probe(x["archivo"])["hdr"] else ""
+        tonemap = TONEMAP_HDR + "," if not x["imagen"] and i["hdr"] else ""
         ventana.dibujar(x, n, caja, alto, W, ventana.ENTRADAS[k % len(ventana.ENTRADAS)], color[k % len(color)],
                         x["titulo"], letra, sale, FFMPEG, FPS, tonemap)
         x["archivo"], x["imagen"], k = sale, False, k + 1
@@ -798,6 +847,7 @@ def main():
     ap.add_argument("--quitar", help="numeros de frase a quitar: 3,7")
     ap.add_argument("--dejar", help="numeros de frase a recuperar: 2")
     ap.add_argument("--guion", help="tu texto, una frase por linea: se queda con la ultima toma de cada una")
+    ap.add_argument("--corrige", help='palabras que oyo mal: "red line=Redline; jeison=JSON"')
     ap.add_argument("--gancho", default="", help="texto de la tarjeta del principio")
     ap.add_argument("--cta", help="boton de los ultimos 3 segundos")
     ap.add_argument("--cierre", help="pantalla final, hasta 3 textos separados por |")
@@ -809,6 +859,7 @@ def main():
     ap.add_argument("--rapido", action="store_true", help="no vuelve a transcribir el resultado")
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
+    leer_corrige(a.corrige)
     t0 = time.time()
 
     origen = pathlib.Path(a.carpeta).resolve()
@@ -866,6 +917,8 @@ def main():
         if not f["entero"]:
             f["w"] = [p for p in f["w"] if norm(p[0]) not in MULETILLAS]
         if not f["fuera"] and (f["w"] or f["entero"]):
+            if f["w"]:                                  # marca donde acaba cada frase
+                f["w"] = f["w"][:-1] + [(*f["w"][-1][:3], True)]
             quedan.append(f)
     if not quedan:
         raise SystemExit("\nNo quedo ninguna frase. Si el video no tiene voz, este motor no es para el.")
@@ -873,23 +926,25 @@ def main():
     db = {c: energia(clips[c]) for c in usados if info[c]["audio"]}
     tr = tramos(quedan, info, float(REEL.get("pausa_maxima_s", 0.4)), db, palabras)
     acercar = float(a.acercar or REEL.get("acercar", 1.0))
-    caras = [buscar_cara(clips[c], info[c], [t for t in tr if t["clip"] == c], a.centro)
-             for c in sorted(usados) if not info[c]["pantalla"]]
-    caras = [c for c in caras if c]
+    cara_de = {c: None if info[c]["pantalla"] else
+               buscar_cara(clips[c], info[c], [t for t in tr if t["clip"] == c], a.centro) for c in sorted(usados)}
+    caras = [c for c in cara_de.values() if c]
     margen = margen_subs(caras, acercar)
 
-    pal, voz_total = [], 0.0
+    pal, voz_total, cajas = [], 0.0, []
     for t in tr:
+        if not cara_de[t["clip"]]:
+            cajas.append((voz_total, voz_total + t["d"]))
         for p in t["w"]:
             pal.append((p[0], max(0, p[1] - t["a"]) + voz_total,
-                        min(t["d"], max(0, p[2] - t["a"])) + voz_total))
+                        min(t["d"], max(0, p[2] - t["a"])) + voz_total, *p[3:]))
         voz_total += t["d"]
 
     for rol in ("titular", "italica"):
         shutil.copy(fuente(rol)[1], tmp / "fuentes")
     apoyo, sueltos = leer_apoyo(carpeta, pal, voz_total)
     escribir_subs(pal, tmp / "subs.ass", listo / f"{a.nombre}.srt", voz_total, margen,
-                  zonas_subs(apoyo, caras, acercar))
+                  zonas_subs(apoyo, caras, acercar), cajas)
     capas, golpes = [], []
     if a.gancho:
         png_tarjeta(a.gancho, tmp / "gancho.png", 92, 3, COLOR.get("fondo_claro", "#FFFFFF"),
@@ -910,6 +965,11 @@ def main():
         ini = max(0, voz_total - 3)
         capas = [(p, i, min(z, ini)) for p, i, z in capas]
         capas.append(("cta.png", ini, voz_total + 1))
+        for x in apoyo:
+            if x["b"] > ini and x["modo"] in ("ventana", "escena"):
+                if x["titulo"]:
+                    print(f"  aviso: \"{x['titulo']}\" no se pone, ahi va el boton final")
+                x["titulo"], x["boton"] = "", True
         golpes.append((ini, sonidos.elegir("texto", carpeta.name, usados_sfx), -8))
     cierre = [x.strip() for x in a.cierre.split("|")] if a.cierre is not None else REEL.get("cierre", [])
     cierre = [x for x in cierre if x][:3]

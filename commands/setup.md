@@ -5,7 +5,7 @@ description: Configura el kit con tu marca. Se corre una sola vez.
 # Setup
 
 Vas a configurar este kit para la marca de quien lo está usando. **No asumas nada
-del autor original del repo.** Todo sale de las respuestas de esta persona.
+del autor original del repo.** Háblale en el idioma en que te escribe. Todo sale de las respuestas de esta persona.
 
 El kit está en `${CLAUDE_PLUGIN_ROOT}`. Si esa ruta sale vacía, es la carpeta del repo.
 `mi-marca.json` se guarda en **la carpeta donde la persona trabaja**, no dentro del

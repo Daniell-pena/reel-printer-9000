@@ -21,7 +21,8 @@ python "$KIT/tools/reel.py" clips/ --gancho "La primera frase en pantalla" --cta
 
 1. **`--solo-texto` primero.** Lee `listo/texto.txt`: cada frase con su número y lo que
    se quitó. Corrige con `--dejar 4` o `--quitar 7,8`. Si la persona leyó un guion,
-   pásalo con `--guion guion.txt` y se queda con la última toma de cada línea.
+   pásalo con `--guion guion.txt` y se queda con la última toma de cada línea. Si oyó
+   mal un nombre, arréglalo con `--corrige "red line=Redline; jeison=JSON"`.
 2. **El gancho:** máximo 9 palabras, la cifra o el resultado más concreto que **dijo**
    la persona. No lo inventes.
 3. **Escribe `apoyo.json`** en la carpeta de los clips. Busca una imagen para cada cosa

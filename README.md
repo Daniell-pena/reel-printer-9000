@@ -1,148 +1,109 @@
-# REEL PRINTER 9000
+# Reel Printer 9000
 
-### Edita Reels y TikToks como un profesional sin saber nada de edición.
+**English** · [Español](README.es.md)
 
-Le tiras las tomas crudas del teléfono a una carpeta. Te devuelve el video montado,
-con subtítulos, gráficos, efectos de sonido y audio nivelado.
+A Claude Code plugin for people who have never edited a video. Put your raw phone clips in a folder, type one command, and get a finished Reel, TikTok or Short.
 
-No es un tutorial. Es el pipeline que corre.
+![Example made with one command](docs/example.gif)
+
+[Watch the example with sound](docs/example.mp4). It was made from four raw clips of [Redline](https://github.com/Daniell-pena/redline), with a computer voice and one line said twice on purpose. The plugin dropped the bad take by itself.
+
+## Install
+
+In Claude Code:
 
 ```
-/setup     seis preguntas, una sola vez
-/reel      tus clips crudos entran, el reel sale
+/plugin marketplace add Daniell-pena/reel-printer-9000
+/plugin install reel-printer-9000@reel-printer
 ```
 
----
-
-## Por qué existe
-
-Cada regla que hay aquí adentro costó un error caro. Reales, míos:
-
-- Los subtítulos se me apilaban y la frase se leía **al revés**. 26 veces en 17
-  segundos. No daba error. Nadie lo vio.
-- Una toma se veía apagada y le eché la culpa a mis luces. Era el archivo.
-- Mi voz sonaba tapada y le iba a subir agudos. Habría quedado peor.
-- ffmpeg me daba "permiso denegado" sin decir por qué. Perdí una hora.
-
-**Todo eso ya está resuelto aquí adentro.** Tú no lo tienes que aprender.
-
----
-
-## Instalar
-
-```bash
-git clone https://github.com/daniell-pena/reel-printer-9000
-cd reel-printer-9000
-```
-
-Abre Claude Code ahí y escribe:
+Then:
 
 ```
 /setup
+/reel my-clips
 ```
 
-Seis preguntas: tus colores, tus tipografías, dónde está tu ffmpeg. Se guarda en
-`mi-marca.json` y **todo sale con tu marca, no con la mía.**
+`/setup` asks for your colors, fonts and language, finds ffmpeg and installs what is missing. You do it once.
 
----
+You need [Claude Code](https://claude.com/claude-code), Python 3.10 or newer, and ffmpeg.
 
-## Comandos
+## What you get
 
-| | |
+![Frames from the finished example](docs/sheet.jpg)
+
+- **Cuts on your voice.** Long pauses go away. If you say a line twice, the last take stays.
+- **Subtitles** that follow your words and stay off your face.
+- **Your screenshots on screen** when you name them, in four layouts: window, full scene, full screen or top half.
+- **429 sound effects** in 19 groups (click, typing, money, error, message and more), with no repeats inside a video.
+- **Soft music** that drops when you talk.
+- **HDR color fixed clip by clip**, so iPhone footage does not look gray.
+- **Final volume near -14 LUFS**, checked on the finished file.
+- **A cover line at the start and a button at the end**, if you want them.
+
+Each run leaves the video, a version with no music, an `.srt` file and a sheet of frames so you can check it fast.
+
+## Commands
+
+| Command | What it does |
 |---|---|
-| `/setup` | las seis preguntas. Una sola vez |
-| `/reel <carpeta>` | tus clips crudos salen montados |
-| `/caption <video>` | el caption con el CTA de comentario |
-| `/viral <urls>` | las métricas reales de los videos que pegaron |
+| `/setup` | Saves your brand. Once. |
+| `/reel <folder>` | Raw clips in, finished video out. |
+| `/caption <video>` | Writes the post text. |
+| `/imagen <idea>` | Backgrounds and icons, free options first. |
+| `/viral <links>` | Pulls the public numbers of videos that worked. |
 
----
+If another plugin uses the same name, type the long one: `/reel-printer-9000:reel`.
 
-## Lo que hace solo, sin que se lo pidas
+## Put something on screen
 
-**Corta por lo que dices.** Transcribe, encuentra el arranque real de tu voz y corta
-palabra por palabra. Sin huecos muertos.
+Add `apoyo.json` next to your clips, or let Claude write it for you:
 
-**Arregla el color de cada clip por separado.** Si mezclaste tomas HDR con SDR, el
-truco de siempre te apaga una. Aquí cada clip se pregunta qué es.
-
-**Pone subtítulos que no se apilan.** Cada línea termina exacto donde empieza la
-siguiente, que es la única forma de que libass no dibuje una encima de la otra.
-
-**Mete algo cada 3 segundos.** Un efecto, un corte duro, un zoom. Y lo verifica con
-un `assert`: si el hueco más grande pasa de 3 segundos, **el build falla**. No es una
-promesa, es una condición.
-
-**Nunca te tapa la cara con un gráfico.** Mide dónde está tu cabeza en cada corte.
-
-**Nivela el audio a -14 LUFS**, que es el estándar de Instagram.
-
----
-
-## Lo que NO hace, a propósito
-
-- **No pasa tu metraje por IA de video.** Te regenera la cara y te rompe el sync de
-  labios. Tu cara se queda como es.
-- **No te aplica filtro, grade ni suavizado de piel.** Solo lo que pidas.
-- **No inventa números.** Si te dice que quedó a -14.1 LUFS, es porque lo midió.
-
-Hay una puerta de calidad, `tools/verificar_reel.py`, que mide el resultado y falla
-si algo está mal. **Mide, no opina.**
-
----
-
-## Requisitos
-
-- [Claude Code](https://claude.com/claude-code)
-- Python 3.10+ con `numpy`, `Pillow` y `yt-dlp`
-- ffmpeg y ffprobe (el `/setup` te ayuda a encontrarlos)
-
-Todo lo demás es opcional. Para generar fondos e iconos hay opciones gratis y de
-pago, y el `/setup` te recomienda cuál según tu caso. Ver
-[`skills/imagenes/SKILL.md`](skills/imagenes/SKILL.md).
-
----
-
-## Las reglas están escritas, no memorizadas
-
-[`CLAUDE.md`](CLAUDE.md) se carga solo en cada sesión de Claude Code. Por eso el
-kit **no se olvida** de tus colores, tus tipografías ni de ninguna de las 12 reglas,
-por larga que sea la conversación.
-
----
-
-## Licencia
-
-MIT. Úsalo, véndelo, cámbiale lo que quieras.
-
----
----
-
-# REEL PRINTER 9000 (English)
-
-### Edit Reels and TikToks like a pro without knowing anything about editing.
-
-Drop your raw phone clips in a folder. Get back a cut video with subtitles,
-graphics, sound effects and levelled audio.
-
-```bash
-git clone https://github.com/daniell-pena/reel-printer-9000
-cd reel-printer-9000
+```json
+[
+  {"cuando": "your browser", "archivo": "menu.png", "segundos": 2.2, "modo": "ventana", "titulo": "In your browser"},
+  {"cuando": "melt down", "sonido": "error"}
+]
 ```
 
-Open Claude Code and run `/setup`. Six questions, then everything comes out in your
-colors and your fonts.
+`cuando` is the words you say. `archivo` is the image or video to show. `modo` is `ventana` (window), `escena` (scene), `lleno` (full) or `mitad` (half).
 
-Commands: `/setup`, `/reel`, `/caption`, `/viral`.
+## Use it without Claude Code
 
-**What it does on its own:** cuts on your actual speech, tone maps each clip
-separately, writes subtitles that cannot stack, puts something on screen every 3
-seconds (enforced by an `assert`, not a promise), never covers your face, and
-levels audio to -14 LUFS.
+```sh
+git clone https://github.com/Daniell-pena/reel-printer-9000
+cd reel-printer-9000
+pip install -r requirements.txt
+python tools/verificar.py
+python tools/reel.py my-clips --idioma en --gancho "Your hook" --cta "Save this"
+```
 
-**What it refuses to do:** run your footage through video AI, grade or smooth your
-skin, or claim anything it did not measure.
+| Option | What it does |
+|---|---|
+| `--solo-texto` | Shows what it heard and what it would cut. Renders nothing. |
+| `--quitar 3,7` / `--dejar 2` | Remove or bring back a line by its number. |
+| `--corrige "red line=Redline"` | Fixes a word it heard wrong. |
+| `--guion script.txt` | You read a script: keeps the last take of each line. |
+| `--musica no` | No music. You can also pass your own file. |
 
-Every rule in here came from a real mistake. They live in `CLAUDE.md`, which Claude
-Code loads automatically, so it never forgets them mid-conversation.
+Other tools in `tools/`: `pantalla.py` takes a screenshot of a web page and highlights a line, `arreglo.py` finds flashes in a finished video (very dark footage can give false alarms), `sonidos.py` lists the sounds.
 
-MIT licensed.
+## What it does not do
+
+- It never sends your footage through a video generator. Your face stays yours.
+- It adds no filters and no skin smoothing.
+- It does not post anything for you.
+- It needs a voice. A video with no talking is not for this tool.
+
+## Good to know
+
+- Rendering takes about 4 to 8 times the length of the video on a normal laptop with no graphics card.
+- Transcription runs on your computer. The first run downloads the speech model.
+- Tested on Windows 11 with Python 3.12. Mac and Linux should work, but I have not tested them yet.
+- Tool messages and the inside guides are in Spanish. Claude answers in your language.
+
+## License
+
+Code is [MIT](LICENSE). Sounds are CC0 ([list](sonidos/LICENCIAS.txt)). Fonts use the Open Font License.
+
+Made by [Daniel Pena](https://github.com/Daniell-pena).
