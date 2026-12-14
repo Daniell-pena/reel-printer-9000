@@ -84,8 +84,11 @@ def main():
     if missing:
         sys.exit(f"MISSING: {' and '.join(missing)}. Install it with: {FFMPEG}\nThen open a new terminal and run this again.")
     print("ffmpeg: ready")
-    print(f"\nALL SET. Try the example:\n  {py.relative_to(here)} {os.path.relpath(ROOT, here) if ROOT.drive == here.drive else ROOT}"
-          .rstrip(".") + f"{os.sep}engine{os.sep}make.py" + f" {ROOT / 'examples' / 'four-questions'}")
+    def show(p):
+        """Short when the engine is in this folder, full and in quotes when it is somewhere else."""
+        return str(p.relative_to(here)) if p.is_relative_to(here) else f'"{p}"'
+
+    print(f"\nALL SET. Try the example:\n  {show(py)} {show(ROOT / 'engine' / 'make.py')} {show(ROOT / 'examples' / 'four-questions')}")
 
 
 if __name__ == "__main__":
