@@ -1,0 +1,11 @@
+{
+  "handle": "@yourname",
+  "language": "en",
+  "whisper_model": "small",
+  "browser_channel": "chrome",
+  "ffmpeg_dir": "",
+  "model": "",
+  "workers": 0,
+  "work_dir": "work",
+  "out_dir": "out"
+}

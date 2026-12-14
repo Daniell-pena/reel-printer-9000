@@ -1,0 +1,6 @@
+429 sound effects in 20 folders. manifest.json lists the source of every file.
+
+kn-*  Kenney (https://kenney.nl), Creative Commons Zero (CC0 1.0).
+      Packs: casino-audio, digital-audio, impact-sounds, interface-sounds, music-jingles, rpg-audio,
+      sci-fi-sounds, ui-audio. Trimmed, levelled and saved as mp3. No credit is required.
+co-*  Made from scratch with code for this project. MIT, like the rest of the repo.

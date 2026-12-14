@@ -1,0 +1,2671 @@
+{
+ "click": {
+  "use": "Button click, cursor, selection, switch",
+  "files": [
+   {
+    "file": "click/kn-click1.mp3",
+    "seconds": 0.04,
+    "hz": 3907,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-click2.mp3",
+    "seconds": 0.05,
+    "hz": 3063,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-click3.mp3",
+    "seconds": 0.04,
+    "hz": 4433,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-click4.mp3",
+    "seconds": 0.04,
+    "hz": 5937,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-click5.mp3",
+    "seconds": 0.03,
+    "hz": 5041,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-metalclick.mp3",
+    "seconds": 0.34,
+    "hz": 6356,
+    "source": "Kenney rpg-audio (CC0)"
+   },
+   {
+    "file": "click/kn-mouseclick1.mp3",
+    "seconds": 0.05,
+    "hz": 9055,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-mouserelease1.mp3",
+    "seconds": 0.05,
+    "hz": 10287,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-select-001.mp3",
+    "seconds": 0.03,
+    "hz": 3078,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-select-002.mp3",
+    "seconds": 0.04,
+    "hz": 2505,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-select-003.mp3",
+    "seconds": 0.18,
+    "hz": 4110,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-select-004.mp3",
+    "seconds": 0.18,
+    "hz": 2933,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-select-005.mp3",
+    "seconds": 0.18,
+    "hz": 2067,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-select-006.mp3",
+    "seconds": 0.18,
+    "hz": 985,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-select-007.mp3",
+    "seconds": 0.04,
+    "hz": 7333,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-select-008.mp3",
+    "seconds": 0.04,
+    "hz": 11118,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-switch-001.mp3",
+    "seconds": 0.13,
+    "hz": 4828,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-switch-002.mp3",
+    "seconds": 0.13,
+    "hz": 2450,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-switch-003.mp3",
+    "seconds": 0.21,
+    "hz": 3254,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-switch-004.mp3",
+    "seconds": 0.14,
+    "hz": 4866,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-switch-005.mp3",
+    "seconds": 0.14,
+    "hz": 2539,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-switch-006.mp3",
+    "seconds": 0.13,
+    "hz": 2286,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-switch-007.mp3",
+    "seconds": 0.13,
+    "hz": 1956,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-switch1.mp3",
+    "seconds": 0.11,
+    "hz": 6000,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch10.mp3",
+    "seconds": 0.09,
+    "hz": 5545,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch11.mp3",
+    "seconds": 0.11,
+    "hz": 4120,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch12.mp3",
+    "seconds": 0.05,
+    "hz": 7514,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch14.mp3",
+    "seconds": 0.03,
+    "hz": 7671,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch15.mp3",
+    "seconds": 0.15,
+    "hz": 5706,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch16.mp3",
+    "seconds": 0.09,
+    "hz": 6283,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch17.mp3",
+    "seconds": 0.06,
+    "hz": 5171,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch18.mp3",
+    "seconds": 0.09,
+    "hz": 5424,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch19.mp3",
+    "seconds": 0.07,
+    "hz": 5543,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch2.mp3",
+    "seconds": 0.1,
+    "hz": 6288,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch20.mp3",
+    "seconds": 0.17,
+    "hz": 5436,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch21.mp3",
+    "seconds": 0.2,
+    "hz": 4794,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch22.mp3",
+    "seconds": 0.12,
+    "hz": 5005,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch23.mp3",
+    "seconds": 0.15,
+    "hz": 5102,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch24.mp3",
+    "seconds": 0.13,
+    "hz": 4980,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch25.mp3",
+    "seconds": 0.16,
+    "hz": 5083,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch26.mp3",
+    "seconds": 0.06,
+    "hz": 5260,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch27.mp3",
+    "seconds": 0.09,
+    "hz": 5034,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch28.mp3",
+    "seconds": 0.07,
+    "hz": 4742,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch29.mp3",
+    "seconds": 0.07,
+    "hz": 7122,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch3.mp3",
+    "seconds": 0.14,
+    "hz": 7225,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch30.mp3",
+    "seconds": 0.08,
+    "hz": 4689,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch31.mp3",
+    "seconds": 0.1,
+    "hz": 6182,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch32.mp3",
+    "seconds": 0.23,
+    "hz": 5961,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch33.mp3",
+    "seconds": 0.33,
+    "hz": 6768,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch34.mp3",
+    "seconds": 0.21,
+    "hz": 6559,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch35.mp3",
+    "seconds": 0.12,
+    "hz": 8268,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch36.mp3",
+    "seconds": 0.09,
+    "hz": 6956,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch37.mp3",
+    "seconds": 0.1,
+    "hz": 8661,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch38.mp3",
+    "seconds": 0.24,
+    "hz": 5009,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch4.mp3",
+    "seconds": 0.1,
+    "hz": 6232,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch5.mp3",
+    "seconds": 0.12,
+    "hz": 8019,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch6.mp3",
+    "seconds": 0.15,
+    "hz": 6680,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch7.mp3",
+    "seconds": 0.13,
+    "hz": 5941,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch8.mp3",
+    "seconds": 0.08,
+    "hz": 5707,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-switch9.mp3",
+    "seconds": 0.09,
+    "hz": 6432,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "click/kn-tick-004.mp3",
+    "seconds": 0.04,
+    "hz": 3795,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-toggle-001.mp3",
+    "seconds": 0.1,
+    "hz": 4063,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-toggle-002.mp3",
+    "seconds": 0.1,
+    "hz": 4532,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-toggle-003.mp3",
+    "seconds": 0.1,
+    "hz": 8236,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "click/kn-toggle-004.mp3",
+    "seconds": 0.06,
+    "hz": 4918,
+    "source": "Kenney interface-sounds (CC0)"
+   }
+  ]
+ },
+ "text": {
+  "use": "A text, chip or label appears",
+  "files": [
+   {
+    "file": "text/kn-glass-001.mp3",
+    "seconds": 0.19,
+    "hz": 2226,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "text/kn-glass-002.mp3",
+    "seconds": 0.09,
+    "hz": 2324,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "text/kn-glass-003.mp3",
+    "seconds": 0.1,
+    "hz": 2043,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "text/kn-glass-004.mp3",
+    "seconds": 0.52,
+    "hz": 7478,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "text/kn-glass-005.mp3",
+    "seconds": 0.05,
+    "hz": 2851,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "text/kn-glass-006.mp3",
+    "seconds": 0.06,
+    "hz": 2265,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "text/kn-impactglass-light-000.mp3",
+    "seconds": 0.11,
+    "hz": 2022,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "text/kn-impactglass-light-001.mp3",
+    "seconds": 0.11,
+    "hz": 2114,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "text/kn-impactglass-light-002.mp3",
+    "seconds": 0.12,
+    "hz": 2417,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "text/kn-impactglass-light-003.mp3",
+    "seconds": 0.11,
+    "hz": 2008,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "text/kn-impactglass-light-004.mp3",
+    "seconds": 0.11,
+    "hz": 1897,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "text/kn-pluck-001.mp3",
+    "seconds": 0.07,
+    "hz": 8706,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "text/kn-pluck-002.mp3",
+    "seconds": 0.09,
+    "hz": 9342,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "text/kn-rollover1.mp3",
+    "seconds": 0.17,
+    "hz": 4751,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "text/kn-rollover2.mp3",
+    "seconds": 0.03,
+    "hz": 3827,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "text/kn-rollover3.mp3",
+    "seconds": 0.07,
+    "hz": 6507,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "text/kn-rollover4.mp3",
+    "seconds": 0.06,
+    "hz": 2863,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "text/kn-rollover5.mp3",
+    "seconds": 0.09,
+    "hz": 2402,
+    "source": "Kenney ui-audio (CC0)"
+   },
+   {
+    "file": "text/kn-rollover6.mp3",
+    "seconds": 0.12,
+    "hz": 535,
+    "source": "Kenney ui-audio (CC0)"
+   }
+  ]
+ },
+ "image": {
+  "use": "An image, card or window comes in",
+  "files": [
+   {
+    "file": "image/kn-bookplace1.mp3",
+    "seconds": 0.17,
+    "hz": 3637,
+    "source": "Kenney rpg-audio (CC0)"
+   },
+   {
+    "file": "image/kn-bookplace2.mp3",
+    "seconds": 0.2,
+    "hz": 3069,
+    "source": "Kenney rpg-audio (CC0)"
+   },
+   {
+    "file": "image/kn-bookplace3.mp3",
+    "seconds": 0.18,
+    "hz": 3940,
+    "source": "Kenney rpg-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-place-1.mp3",
+    "seconds": 0.14,
+    "hz": 4053,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-place-2.mp3",
+    "seconds": 0.22,
+    "hz": 5155,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-place-3.mp3",
+    "seconds": 0.23,
+    "hz": 4880,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-place-4.mp3",
+    "seconds": 0.46,
+    "hz": 4914,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-shove-1.mp3",
+    "seconds": 0.65,
+    "hz": 5768,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-shove-2.mp3",
+    "seconds": 0.56,
+    "hz": 5539,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-shove-3.mp3",
+    "seconds": 0.67,
+    "hz": 6003,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-shove-4.mp3",
+    "seconds": 0.66,
+    "hz": 5447,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-slide-1.mp3",
+    "seconds": 0.09,
+    "hz": 3282,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-slide-2.mp3",
+    "seconds": 0.53,
+    "hz": 4779,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-slide-3.mp3",
+    "seconds": 0.57,
+    "hz": 4312,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-slide-4.mp3",
+    "seconds": 0.37,
+    "hz": 5727,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-slide-5.mp3",
+    "seconds": 0.15,
+    "hz": 4996,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-slide-6.mp3",
+    "seconds": 0.11,
+    "hz": 5617,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-slide-7.mp3",
+    "seconds": 0.54,
+    "hz": 5636,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-card-slide-8.mp3",
+    "seconds": 0.58,
+    "hz": 4459,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-chip-lay-1.mp3",
+    "seconds": 0.08,
+    "hz": 7022,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-chip-lay-2.mp3",
+    "seconds": 0.05,
+    "hz": 8008,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-chip-lay-3.mp3",
+    "seconds": 0.15,
+    "hz": 1810,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "image/kn-drop-001.mp3",
+    "seconds": 0.05,
+    "hz": 2006,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "image/kn-drop-002.mp3",
+    "seconds": 0.08,
+    "hz": 809,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "image/kn-drop-003.mp3",
+    "seconds": 0.08,
+    "hz": 866,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "image/kn-drop-004.mp3",
+    "seconds": 0.11,
+    "hz": 787,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "image/kn-dropleather.mp3",
+    "seconds": 0.27,
+    "hz": 3762,
+    "source": "Kenney rpg-audio (CC0)"
+   },
+   {
+    "file": "image/kn-impactsoft-medium-000.mp3",
+    "seconds": 0.12,
+    "hz": 177,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "image/kn-impactsoft-medium-001.mp3",
+    "seconds": 0.18,
+    "hz": 134,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "image/kn-impactsoft-medium-002.mp3",
+    "seconds": 0.13,
+    "hz": 132,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "image/kn-impactsoft-medium-003.mp3",
+    "seconds": 0.14,
+    "hz": 163,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "image/kn-impactsoft-medium-004.mp3",
+    "seconds": 0.14,
+    "hz": 139,
+    "source": "Kenney impact-sounds (CC0)"
+   }
+  ]
+ },
+ "transition": {
+  "use": "Scene change with a graphic (short, soft whoosh)",
+  "files": [
+   {
+    "file": "transition/co-whoosh-01.mp3",
+    "seconds": 0.28,
+    "hz": 1520,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-02.mp3",
+    "seconds": 0.29,
+    "hz": 2080,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-03.mp3",
+    "seconds": 0.3,
+    "hz": 1563,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-04.mp3",
+    "seconds": 0.18,
+    "hz": 2089,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-05.mp3",
+    "seconds": 0.18,
+    "hz": 2218,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-06.mp3",
+    "seconds": 0.19,
+    "hz": 1704,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-07.mp3",
+    "seconds": 0.17,
+    "hz": 1749,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-08.mp3",
+    "seconds": 0.24,
+    "hz": 2188,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-09.mp3",
+    "seconds": 0.3,
+    "hz": 1526,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-10.mp3",
+    "seconds": 0.31,
+    "hz": 2492,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-11.mp3",
+    "seconds": 0.29,
+    "hz": 1660,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-12.mp3",
+    "seconds": 0.29,
+    "hz": 2083,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-13.mp3",
+    "seconds": 0.31,
+    "hz": 1782,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-14.mp3",
+    "seconds": 0.27,
+    "hz": 2069,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-15.mp3",
+    "seconds": 0.21,
+    "hz": 1416,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-16.mp3",
+    "seconds": 0.28,
+    "hz": 2328,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-17.mp3",
+    "seconds": 0.24,
+    "hz": 1749,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-18.mp3",
+    "seconds": 0.23,
+    "hz": 2099,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-19.mp3",
+    "seconds": 0.21,
+    "hz": 1859,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-20.mp3",
+    "seconds": 0.22,
+    "hz": 1567,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-21.mp3",
+    "seconds": 0.15,
+    "hz": 1856,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-22.mp3",
+    "seconds": 0.22,
+    "hz": 2062,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-23.mp3",
+    "seconds": 0.16,
+    "hz": 1551,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/co-whoosh-24.mp3",
+    "seconds": 0.23,
+    "hz": 2525,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "transition/kn-bookflip1.mp3",
+    "seconds": 0.39,
+    "hz": 6076,
+    "source": "Kenney rpg-audio (CC0)"
+   },
+   {
+    "file": "transition/kn-bookflip2.mp3",
+    "seconds": 0.34,
+    "hz": 6372,
+    "source": "Kenney rpg-audio (CC0)"
+   },
+   {
+    "file": "transition/kn-bookflip3.mp3",
+    "seconds": 0.18,
+    "hz": 6818,
+    "source": "Kenney rpg-audio (CC0)"
+   },
+   {
+    "file": "transition/kn-card-fan-1.mp3",
+    "seconds": 0.69,
+    "hz": 4712,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "transition/kn-card-fan-2.mp3",
+    "seconds": 0.7,
+    "hz": 3951,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "transition/kn-cloth1.mp3",
+    "seconds": 0.47,
+    "hz": 2327,
+    "source": "Kenney rpg-audio (CC0)"
+   },
+   {
+    "file": "transition/kn-cloth2.mp3",
+    "seconds": 0.29,
+    "hz": 2425,
+    "source": "Kenney rpg-audio (CC0)"
+   },
+   {
+    "file": "transition/kn-cloth3.mp3",
+    "seconds": 0.45,
+    "hz": 2078,
+    "source": "Kenney rpg-audio (CC0)"
+   },
+   {
+    "file": "transition/kn-cloth4.mp3",
+    "seconds": 0.38,
+    "hz": 3950,
+    "source": "Kenney rpg-audio (CC0)"
+   },
+   {
+    "file": "transition/kn-clothbelt.mp3",
+    "seconds": 0.63,
+    "hz": 7980,
+    "source": "Kenney rpg-audio (CC0)"
+   },
+   {
+    "file": "transition/kn-clothbelt2.mp3",
+    "seconds": 0.47,
+    "hz": 7801,
+    "source": "Kenney rpg-audio (CC0)"
+   }
+  ]
+ },
+ "up": {
+  "use": "Something rises, grows or opens",
+  "files": [
+   {
+    "file": "up/co-rise-01.mp3",
+    "seconds": 0.36,
+    "hz": 2378,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "up/co-rise-02.mp3",
+    "seconds": 0.36,
+    "hz": 2402,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "up/co-rise-03.mp3",
+    "seconds": 0.36,
+    "hz": 2406,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "up/co-rise-04.mp3",
+    "seconds": 0.37,
+    "hz": 2418,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "up/co-rise-05.mp3",
+    "seconds": 0.36,
+    "hz": 2415,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "up/co-rise-06.mp3",
+    "seconds": 0.37,
+    "hz": 2409,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "up/kn-highup.mp3",
+    "seconds": 0.36,
+    "hz": 1143,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-maximize-001.mp3",
+    "seconds": 0.25,
+    "hz": 5508,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "up/kn-maximize-002.mp3",
+    "seconds": 0.25,
+    "hz": 4260,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "up/kn-maximize-003.mp3",
+    "seconds": 0.2,
+    "hz": 8039,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "up/kn-maximize-004.mp3",
+    "seconds": 0.39,
+    "hz": 9611,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "up/kn-maximize-005.mp3",
+    "seconds": 0.45,
+    "hz": 9138,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "up/kn-maximize-006.mp3",
+    "seconds": 0.37,
+    "hz": 420,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "up/kn-maximize-007.mp3",
+    "seconds": 0.17,
+    "hz": 2412,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "up/kn-maximize-008.mp3",
+    "seconds": 0.21,
+    "hz": 430,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "up/kn-maximize-009.mp3",
+    "seconds": 0.2,
+    "hz": 1285,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "up/kn-open-001.mp3",
+    "seconds": 0.14,
+    "hz": 12164,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "up/kn-open-002.mp3",
+    "seconds": 0.3,
+    "hz": 9553,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "up/kn-open-003.mp3",
+    "seconds": 0.3,
+    "hz": 10829,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "up/kn-open-004.mp3",
+    "seconds": 0.3,
+    "hz": 11741,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "up/kn-phaserup1.mp3",
+    "seconds": 0.39,
+    "hz": 965,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-phaserup2.mp3",
+    "seconds": 0.3,
+    "hz": 1137,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-phaserup3.mp3",
+    "seconds": 0.37,
+    "hz": 1099,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-phaserup4.mp3",
+    "seconds": 0.27,
+    "hz": 1124,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-phaserup5.mp3",
+    "seconds": 0.21,
+    "hz": 935,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-phaserup6.mp3",
+    "seconds": 0.26,
+    "hz": 1188,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-phaserup7.mp3",
+    "seconds": 0.29,
+    "hz": 1314,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-powerup1.mp3",
+    "seconds": 0.95,
+    "hz": 3033,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-powerup10.mp3",
+    "seconds": 0.36,
+    "hz": 4737,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-powerup11.mp3",
+    "seconds": 0.43,
+    "hz": 3814,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-powerup12.mp3",
+    "seconds": 0.64,
+    "hz": 2491,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-powerup2.mp3",
+    "seconds": 0.18,
+    "hz": 3049,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-powerup3.mp3",
+    "seconds": 0.86,
+    "hz": 4223,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-powerup4.mp3",
+    "seconds": 0.25,
+    "hz": 4290,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-powerup5.mp3",
+    "seconds": 0.24,
+    "hz": 5950,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-powerup6.mp3",
+    "seconds": 0.16,
+    "hz": 3812,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-powerup7.mp3",
+    "seconds": 0.28,
+    "hz": 4277,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-powerup8.mp3",
+    "seconds": 0.26,
+    "hz": 4383,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-powerup9.mp3",
+    "seconds": 0.29,
+    "hz": 5147,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "up/kn-zapthreetoneup.mp3",
+    "seconds": 1.0,
+    "hz": 1691,
+    "source": "Kenney digital-audio (CC0)"
+   }
+  ]
+ },
+ "down": {
+  "use": "Something falls, closes or shrinks",
+  "files": [
+   {
+    "file": "down/kn-close-001.mp3",
+    "seconds": 0.14,
+    "hz": 12276,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "down/kn-close-002.mp3",
+    "seconds": 0.31,
+    "hz": 9864,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "down/kn-close-003.mp3",
+    "seconds": 0.31,
+    "hz": 11079,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "down/kn-close-004.mp3",
+    "seconds": 0.31,
+    "hz": 12094,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "down/kn-highdown.mp3",
+    "seconds": 0.37,
+    "hz": 1369,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "down/kn-lowdown.mp3",
+    "seconds": 0.56,
+    "hz": 185,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "down/kn-minimize-001.mp3",
+    "seconds": 0.25,
+    "hz": 5797,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "down/kn-minimize-002.mp3",
+    "seconds": 0.25,
+    "hz": 5426,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "down/kn-minimize-003.mp3",
+    "seconds": 0.2,
+    "hz": 7646,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "down/kn-minimize-004.mp3",
+    "seconds": 0.39,
+    "hz": 9964,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "down/kn-minimize-005.mp3",
+    "seconds": 0.5,
+    "hz": 9270,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "down/kn-minimize-006.mp3",
+    "seconds": 0.36,
+    "hz": 387,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "down/kn-minimize-007.mp3",
+    "seconds": 0.17,
+    "hz": 2554,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "down/kn-minimize-008.mp3",
+    "seconds": 0.21,
+    "hz": 431,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "down/kn-minimize-009.mp3",
+    "seconds": 0.17,
+    "hz": 1333,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "down/kn-phaserdown1.mp3",
+    "seconds": 0.35,
+    "hz": 1298,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "down/kn-phaserdown2.mp3",
+    "seconds": 0.25,
+    "hz": 1057,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "down/kn-phaserdown3.mp3",
+    "seconds": 0.4,
+    "hz": 1076,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "down/kn-zapthreetonedown.mp3",
+    "seconds": 1.0,
+    "hz": 1614,
+    "source": "Kenney digital-audio (CC0)"
+   }
+  ]
+ },
+ "notification": {
+  "use": "Phone alert, message or DM arrives",
+  "files": [
+   {
+    "file": "notification/kn-bong-001.mp3",
+    "seconds": 0.12,
+    "hz": 258,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "notification/kn-pepsound1.mp3",
+    "seconds": 0.3,
+    "hz": 544,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "notification/kn-pepsound2.mp3",
+    "seconds": 0.35,
+    "hz": 507,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "notification/kn-pepsound3.mp3",
+    "seconds": 0.31,
+    "hz": 645,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "notification/kn-pepsound4.mp3",
+    "seconds": 0.41,
+    "hz": 507,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "notification/kn-pepsound5.mp3",
+    "seconds": 0.42,
+    "hz": 826,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "notification/kn-threetone1.mp3",
+    "seconds": 0.49,
+    "hz": 832,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "notification/kn-threetone2.mp3",
+    "seconds": 0.51,
+    "hz": 1705,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "notification/kn-tone1.mp3",
+    "seconds": 0.1,
+    "hz": 1346,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "notification/kn-twotone1.mp3",
+    "seconds": 0.36,
+    "hz": 1321,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "notification/kn-twotone2.mp3",
+    "seconds": 0.38,
+    "hz": 1393,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "notification/kn-zaptwotone.mp3",
+    "seconds": 1.0,
+    "hz": 1781,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "notification/kn-zaptwotone2.mp3",
+    "seconds": 1.0,
+    "hz": 2055,
+    "source": "Kenney digital-audio (CC0)"
+   }
+  ]
+ },
+ "success": {
+  "use": "Done, paid, approved, check mark",
+  "files": [
+   {
+    "file": "success/kn-confirmation-001.mp3",
+    "seconds": 0.28,
+    "hz": 645,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "success/kn-confirmation-002.mp3",
+    "seconds": 0.51,
+    "hz": 2300,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "success/kn-confirmation-003.mp3",
+    "seconds": 0.31,
+    "hz": 3213,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "success/kn-confirmation-004.mp3",
+    "seconds": 0.47,
+    "hz": 1381,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "success/kn-impactbell-heavy-000.mp3",
+    "seconds": 1.05,
+    "hz": 843,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "success/kn-impactbell-heavy-001.mp3",
+    "seconds": 1.26,
+    "hz": 900,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "success/kn-impactbell-heavy-002.mp3",
+    "seconds": 0.43,
+    "hz": 787,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "success/kn-impactbell-heavy-003.mp3",
+    "seconds": 0.38,
+    "hz": 1097,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "success/kn-impactbell-heavy-004.mp3",
+    "seconds": 0.12,
+    "hz": 625,
+    "source": "Kenney impact-sounds (CC0)"
+   }
+  ]
+ },
+ "error": {
+  "use": "Error, something wrong, something lost",
+  "files": [
+   {
+    "file": "error/kn-back-001.mp3",
+    "seconds": 0.05,
+    "hz": 2543,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "error/kn-back-002.mp3",
+    "seconds": 0.05,
+    "hz": 897,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "error/kn-back-003.mp3",
+    "seconds": 0.05,
+    "hz": 4669,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "error/kn-back-004.mp3",
+    "seconds": 0.06,
+    "hz": 1025,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "error/kn-error-001.mp3",
+    "seconds": 0.14,
+    "hz": 8405,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "error/kn-error-002.mp3",
+    "seconds": 0.16,
+    "hz": 9093,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "error/kn-error-003.mp3",
+    "seconds": 0.3,
+    "hz": 5944,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "error/kn-error-004.mp3",
+    "seconds": 0.1,
+    "hz": 2792,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "error/kn-error-005.mp3",
+    "seconds": 0.14,
+    "hz": 1308,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "error/kn-error-006.mp3",
+    "seconds": 0.2,
+    "hz": 1707,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "error/kn-error-007.mp3",
+    "seconds": 0.19,
+    "hz": 4729,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "error/kn-error-008.mp3",
+    "seconds": 0.14,
+    "hz": 2057,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "error/kn-lowrandom.mp3",
+    "seconds": 0.37,
+    "hz": 256,
+    "source": "Kenney digital-audio (CC0)"
+   },
+   {
+    "file": "error/kn-lowthreetone.mp3",
+    "seconds": 0.85,
+    "hz": 208,
+    "source": "Kenney digital-audio (CC0)"
+   }
+  ]
+ },
+ "question": {
+  "use": "Doubt, a question on screen",
+  "files": [
+   {
+    "file": "question/kn-question-001.mp3",
+    "seconds": 0.47,
+    "hz": 1445,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "question/kn-question-002.mp3",
+    "seconds": 0.32,
+    "hz": 740,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "question/kn-question-003.mp3",
+    "seconds": 0.32,
+    "hz": 2422,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "question/kn-question-004.mp3",
+    "seconds": 0.32,
+    "hz": 521,
+    "source": "Kenney interface-sounds (CC0)"
+   }
+  ]
+ },
+ "money": {
+  "use": "Money, charge, coins, invoice",
+  "files": [
+   {
+    "file": "money/kn-chips-collide-1.mp3",
+    "seconds": 0.08,
+    "hz": 6679,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-collide-2.mp3",
+    "seconds": 0.08,
+    "hz": 6728,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-collide-3.mp3",
+    "seconds": 0.06,
+    "hz": 7161,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-collide-4.mp3",
+    "seconds": 0.06,
+    "hz": 7175,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-handle-1.mp3",
+    "seconds": 0.17,
+    "hz": 7550,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-handle-2.mp3",
+    "seconds": 0.41,
+    "hz": 7492,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-handle-3.mp3",
+    "seconds": 0.19,
+    "hz": 6316,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-handle-4.mp3",
+    "seconds": 0.29,
+    "hz": 6157,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-handle-5.mp3",
+    "seconds": 0.83,
+    "hz": 5457,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-handle-6.mp3",
+    "seconds": 0.33,
+    "hz": 6877,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-stack-1.mp3",
+    "seconds": 0.08,
+    "hz": 7262,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-stack-2.mp3",
+    "seconds": 0.09,
+    "hz": 7572,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-stack-3.mp3",
+    "seconds": 0.34,
+    "hz": 6656,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-stack-4.mp3",
+    "seconds": 0.1,
+    "hz": 7618,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-stack-5.mp3",
+    "seconds": 0.07,
+    "hz": 7768,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-chips-stack-6.mp3",
+    "seconds": 0.09,
+    "hz": 7459,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "money/kn-handlecoins.mp3",
+    "seconds": 0.69,
+    "hz": 8505,
+    "source": "Kenney rpg-audio (CC0)"
+   },
+   {
+    "file": "money/kn-handlecoins2.mp3",
+    "seconds": 0.28,
+    "hz": 7273,
+    "source": "Kenney rpg-audio (CC0)"
+   }
+  ]
+ },
+ "hit": {
+  "use": "A hard panel lands, a big number (soft, never over a loud voice)",
+  "files": [
+   {
+    "file": "hit/kn-impactgeneric-light-000.mp3",
+    "seconds": 0.09,
+    "hz": 1214,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactgeneric-light-001.mp3",
+    "seconds": 0.11,
+    "hz": 1207,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactgeneric-light-002.mp3",
+    "seconds": 0.14,
+    "hz": 1268,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactgeneric-light-003.mp3",
+    "seconds": 0.14,
+    "hz": 1162,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactgeneric-light-004.mp3",
+    "seconds": 0.14,
+    "hz": 1355,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactmetal-light-000.mp3",
+    "seconds": 0.19,
+    "hz": 2890,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactmetal-light-001.mp3",
+    "seconds": 0.14,
+    "hz": 2808,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactmetal-light-002.mp3",
+    "seconds": 0.13,
+    "hz": 3307,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactmetal-light-003.mp3",
+    "seconds": 0.26,
+    "hz": 3689,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactmetal-light-004.mp3",
+    "seconds": 0.12,
+    "hz": 2732,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactplank-medium-000.mp3",
+    "seconds": 0.17,
+    "hz": 2226,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactplank-medium-001.mp3",
+    "seconds": 0.38,
+    "hz": 1410,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactplank-medium-002.mp3",
+    "seconds": 0.18,
+    "hz": 1959,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactplank-medium-003.mp3",
+    "seconds": 0.18,
+    "hz": 1769,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactplank-medium-004.mp3",
+    "seconds": 0.15,
+    "hz": 2569,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactplate-light-000.mp3",
+    "seconds": 0.26,
+    "hz": 3884,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactplate-light-001.mp3",
+    "seconds": 0.47,
+    "hz": 4080,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactplate-light-002.mp3",
+    "seconds": 0.35,
+    "hz": 4015,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactplate-light-003.mp3",
+    "seconds": 0.34,
+    "hz": 4274,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactplate-light-004.mp3",
+    "seconds": 0.5,
+    "hz": 4133,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactpunch-medium-000.mp3",
+    "seconds": 0.23,
+    "hz": 534,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactpunch-medium-001.mp3",
+    "seconds": 0.21,
+    "hz": 643,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactpunch-medium-002.mp3",
+    "seconds": 0.26,
+    "hz": 1129,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactpunch-medium-003.mp3",
+    "seconds": 0.22,
+    "hz": 773,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactpunch-medium-004.mp3",
+    "seconds": 0.27,
+    "hz": 585,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactsoft-heavy-000.mp3",
+    "seconds": 0.4,
+    "hz": 177,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactsoft-heavy-001.mp3",
+    "seconds": 0.45,
+    "hz": 168,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactsoft-heavy-002.mp3",
+    "seconds": 0.43,
+    "hz": 192,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactsoft-heavy-003.mp3",
+    "seconds": 0.47,
+    "hz": 142,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactsoft-heavy-004.mp3",
+    "seconds": 0.42,
+    "hz": 157,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impacttin-medium-000.mp3",
+    "seconds": 0.16,
+    "hz": 1323,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impacttin-medium-001.mp3",
+    "seconds": 0.17,
+    "hz": 1658,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impacttin-medium-002.mp3",
+    "seconds": 0.13,
+    "hz": 1475,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impacttin-medium-003.mp3",
+    "seconds": 0.1,
+    "hz": 1481,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impacttin-medium-004.mp3",
+    "seconds": 0.17,
+    "hz": 1650,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactwood-light-000.mp3",
+    "seconds": 0.08,
+    "hz": 876,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactwood-light-001.mp3",
+    "seconds": 0.08,
+    "hz": 536,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactwood-light-002.mp3",
+    "seconds": 0.08,
+    "hz": 820,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactwood-light-003.mp3",
+    "seconds": 0.08,
+    "hz": 458,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactwood-light-004.mp3",
+    "seconds": 0.07,
+    "hz": 660,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactwood-medium-000.mp3",
+    "seconds": 0.16,
+    "hz": 376,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactwood-medium-001.mp3",
+    "seconds": 0.16,
+    "hz": 363,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactwood-medium-002.mp3",
+    "seconds": 0.18,
+    "hz": 619,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactwood-medium-003.mp3",
+    "seconds": 0.16,
+    "hz": 373,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "hit/kn-impactwood-medium-004.mp3",
+    "seconds": 0.18,
+    "hz": 561,
+    "source": "Kenney impact-sounds (CC0)"
+   }
+  ]
+ },
+ "shine": {
+  "use": "Something lights up or stands out",
+  "files": [
+   {
+    "file": "shine/co-shine-01.mp3",
+    "seconds": 0.55,
+    "hz": 1633,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "shine/co-shine-02.mp3",
+    "seconds": 0.55,
+    "hz": 1917,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "shine/co-shine-03.mp3",
+    "seconds": 0.55,
+    "hz": 1469,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "shine/co-shine-04.mp3",
+    "seconds": 0.55,
+    "hz": 1917,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "shine/co-shine-05.mp3",
+    "seconds": 0.55,
+    "hz": 1917,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "shine/co-shine-06.mp3",
+    "seconds": 0.55,
+    "hz": 1633,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "shine/kn-impactglass-heavy-000.mp3",
+    "seconds": 0.24,
+    "hz": 876,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "shine/kn-impactglass-heavy-001.mp3",
+    "seconds": 0.2,
+    "hz": 776,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "shine/kn-impactglass-heavy-002.mp3",
+    "seconds": 0.24,
+    "hz": 742,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "shine/kn-impactglass-heavy-003.mp3",
+    "seconds": 0.17,
+    "hz": 756,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "shine/kn-impactglass-heavy-004.mp3",
+    "seconds": 0.25,
+    "hz": 632,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "shine/kn-impactglass-medium-000.mp3",
+    "seconds": 0.29,
+    "hz": 1009,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "shine/kn-impactglass-medium-001.mp3",
+    "seconds": 0.29,
+    "hz": 1310,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "shine/kn-impactglass-medium-002.mp3",
+    "seconds": 0.26,
+    "hz": 960,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "shine/kn-impactglass-medium-003.mp3",
+    "seconds": 0.29,
+    "hz": 1296,
+    "source": "Kenney impact-sounds (CC0)"
+   },
+   {
+    "file": "shine/kn-impactglass-medium-004.mp3",
+    "seconds": 0.28,
+    "hz": 1151,
+    "source": "Kenney impact-sounds (CC0)"
+   }
+  ]
+ },
+ "scroll": {
+  "use": "A list scrolls, a page turns",
+  "files": [
+   {
+    "file": "scroll/kn-card-shuffle.mp3",
+    "seconds": 0.9,
+    "hz": 6777,
+    "source": "Kenney casino-audio (CC0)"
+   },
+   {
+    "file": "scroll/kn-scroll-001.mp3",
+    "seconds": 0.9,
+    "hz": 10409,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "scroll/kn-scroll-002.mp3",
+    "seconds": 0.9,
+    "hz": 1636,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "scroll/kn-scroll-003.mp3",
+    "seconds": 0.9,
+    "hz": 3041,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "scroll/kn-scroll-004.mp3",
+    "seconds": 0.9,
+    "hz": 5569,
+    "source": "Kenney interface-sounds (CC0)"
+   },
+   {
+    "file": "scroll/kn-scroll-005.mp3",
+    "seconds": 0.9,
+    "hz": 4145,
+    "source": "Kenney interface-sounds (CC0)"
+   }
+  ]
+ },
+ "loading": {
+  "use": "Processing, loading",
+  "files": [
+   {
+    "file": "loading/kn-computernoise-000.mp3",
+    "seconds": 1.5,
+    "hz": 2047,
+    "source": "Kenney sci-fi-sounds (CC0)"
+   },
+   {
+    "file": "loading/kn-computernoise-001.mp3",
+    "seconds": 1.5,
+    "hz": 1866,
+    "source": "Kenney sci-fi-sounds (CC0)"
+   },
+   {
+    "file": "loading/kn-computernoise-002.mp3",
+    "seconds": 1.5,
+    "hz": 2239,
+    "source": "Kenney sci-fi-sounds (CC0)"
+   },
+   {
+    "file": "loading/kn-computernoise-003.mp3",
+    "seconds": 1.5,
+    "hz": 1988,
+    "source": "Kenney sci-fi-sounds (CC0)"
+   },
+   {
+    "file": "loading/kn-forcefield-000.mp3",
+    "seconds": 0.69,
+    "hz": 690,
+    "source": "Kenney sci-fi-sounds (CC0)"
+   },
+   {
+    "file": "loading/kn-forcefield-001.mp3",
+    "seconds": 0.68,
+    "hz": 646,
+    "source": "Kenney sci-fi-sounds (CC0)"
+   },
+   {
+    "file": "loading/kn-forcefield-002.mp3",
+    "seconds": 0.68,
+    "hz": 1049,
+    "source": "Kenney sci-fi-sounds (CC0)"
+   },
+   {
+    "file": "loading/kn-forcefield-003.mp3",
+    "seconds": 0.68,
+    "hz": 768,
+    "source": "Kenney sci-fi-sounds (CC0)"
+   },
+   {
+    "file": "loading/kn-forcefield-004.mp3",
+    "seconds": 0.68,
+    "hz": 816,
+    "source": "Kenney sci-fi-sounds (CC0)"
+   }
+  ]
+ },
+ "key": {
+  "use": "Keys, typing in a field",
+  "files": [
+   {
+    "file": "key/co-key-01.mp3",
+    "seconds": 0.02,
+    "hz": 2896,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-02.mp3",
+    "seconds": 0.02,
+    "hz": 2745,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-03.mp3",
+    "seconds": 0.02,
+    "hz": 2991,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-04.mp3",
+    "seconds": 0.02,
+    "hz": 3299,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-05.mp3",
+    "seconds": 0.02,
+    "hz": 3248,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-06.mp3",
+    "seconds": 0.02,
+    "hz": 2989,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-07.mp3",
+    "seconds": 0.02,
+    "hz": 3566,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-08.mp3",
+    "seconds": 0.03,
+    "hz": 3899,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-09.mp3",
+    "seconds": 0.02,
+    "hz": 3372,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-10.mp3",
+    "seconds": 0.02,
+    "hz": 3629,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-11.mp3",
+    "seconds": 0.02,
+    "hz": 2853,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-12.mp3",
+    "seconds": 0.02,
+    "hz": 3780,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-13.mp3",
+    "seconds": 0.02,
+    "hz": 2090,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-14.mp3",
+    "seconds": 0.02,
+    "hz": 2878,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-15.mp3",
+    "seconds": 0.03,
+    "hz": 2233,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "key/co-key-16.mp3",
+    "seconds": 0.02,
+    "hz": 1997,
+    "source": "Made with code, MIT"
+   }
+  ]
+ },
+ "highlight": {
+  "use": "Highlighter painting a word",
+  "files": [
+   {
+    "file": "highlight/co-highlight-01.mp3",
+    "seconds": 0.24,
+    "hz": 4442,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "highlight/co-highlight-02.mp3",
+    "seconds": 0.21,
+    "hz": 5057,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "highlight/co-highlight-03.mp3",
+    "seconds": 0.26,
+    "hz": 4549,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "highlight/co-highlight-04.mp3",
+    "seconds": 0.26,
+    "hz": 4319,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "highlight/co-highlight-05.mp3",
+    "seconds": 0.18,
+    "hz": 4879,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "highlight/co-highlight-06.mp3",
+    "seconds": 0.22,
+    "hz": 4910,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "highlight/co-highlight-07.mp3",
+    "seconds": 0.24,
+    "hz": 4621,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "highlight/co-highlight-08.mp3",
+    "seconds": 0.26,
+    "hz": 5258,
+    "source": "Made with code, MIT"
+   }
+  ]
+ },
+ "node": {
+  "use": "A diagram node turns on",
+  "files": [
+   {
+    "file": "node/co-node-01.mp3",
+    "seconds": 0.32,
+    "hz": 1090,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "node/co-node-02.mp3",
+    "seconds": 0.32,
+    "hz": 1090,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "node/co-node-03.mp3",
+    "seconds": 0.32,
+    "hz": 1090,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "node/co-node-04.mp3",
+    "seconds": 0.32,
+    "hz": 563,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "node/co-node-05.mp3",
+    "seconds": 0.32,
+    "hz": 703,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "node/co-node-06.mp3",
+    "seconds": 0.32,
+    "hz": 620,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "node/co-node-07.mp3",
+    "seconds": 0.32,
+    "hz": 703,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "node/co-node-08.mp3",
+    "seconds": 0.32,
+    "hz": 1090,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "node/co-node-09.mp3",
+    "seconds": 0.32,
+    "hz": 620,
+    "source": "Made with code, MIT"
+   },
+   {
+    "file": "node/co-node-10.mp3",
+    "seconds": 0.32,
+    "hz": 703,
+    "source": "Made with code, MIT"
+   }
+  ]
+ },
+ "jingle": {
+  "use": "Short musical sting, only with no voice on top",
+  "files": [
+   {
+    "file": "jingle/kn-jingles-hit00.mp3",
+    "seconds": 0.23,
+    "hz": 2258,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit01.mp3",
+    "seconds": 0.46,
+    "hz": 2591,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit02.mp3",
+    "seconds": 0.47,
+    "hz": 2612,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit03.mp3",
+    "seconds": 0.7,
+    "hz": 2296,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit04.mp3",
+    "seconds": 0.58,
+    "hz": 2426,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit05.mp3",
+    "seconds": 0.58,
+    "hz": 2576,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit06.mp3",
+    "seconds": 0.46,
+    "hz": 2469,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit07.mp3",
+    "seconds": 0.23,
+    "hz": 2752,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit08.mp3",
+    "seconds": 0.23,
+    "hz": 2829,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit09.mp3",
+    "seconds": 0.7,
+    "hz": 2736,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit10.mp3",
+    "seconds": 0.7,
+    "hz": 2708,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit11.mp3",
+    "seconds": 0.92,
+    "hz": 2095,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit12.mp3",
+    "seconds": 0.23,
+    "hz": 2235,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit13.mp3",
+    "seconds": 0.23,
+    "hz": 2295,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit14.mp3",
+    "seconds": 0.35,
+    "hz": 2001,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit15.mp3",
+    "seconds": 1.12,
+    "hz": 2499,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-hit16.mp3",
+    "seconds": 0.23,
+    "hz": 2226,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi00.mp3",
+    "seconds": 0.49,
+    "hz": 1663,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi01.mp3",
+    "seconds": 0.99,
+    "hz": 1423,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi02.mp3",
+    "seconds": 0.95,
+    "hz": 1417,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi03.mp3",
+    "seconds": 1.13,
+    "hz": 1257,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi04.mp3",
+    "seconds": 0.52,
+    "hz": 1357,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi05.mp3",
+    "seconds": 0.53,
+    "hz": 1362,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi06.mp3",
+    "seconds": 0.65,
+    "hz": 1142,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi07.mp3",
+    "seconds": 1.32,
+    "hz": 1402,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi08.mp3",
+    "seconds": 0.54,
+    "hz": 1406,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi09.mp3",
+    "seconds": 0.55,
+    "hz": 1411,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi10.mp3",
+    "seconds": 0.76,
+    "hz": 1477,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi11.mp3",
+    "seconds": 0.78,
+    "hz": 1471,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi12.mp3",
+    "seconds": 0.97,
+    "hz": 1249,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi13.mp3",
+    "seconds": 0.87,
+    "hz": 1562,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi14.mp3",
+    "seconds": 0.9,
+    "hz": 1380,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi15.mp3",
+    "seconds": 0.77,
+    "hz": 1366,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-pizzi16.mp3",
+    "seconds": 0.46,
+    "hz": 1664,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel00.mp3",
+    "seconds": 0.84,
+    "hz": 1254,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel01.mp3",
+    "seconds": 1.36,
+    "hz": 1197,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel02.mp3",
+    "seconds": 1.27,
+    "hz": 1200,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel03.mp3",
+    "seconds": 1.37,
+    "hz": 971,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel04.mp3",
+    "seconds": 0.89,
+    "hz": 987,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel05.mp3",
+    "seconds": 0.92,
+    "hz": 982,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel06.mp3",
+    "seconds": 1.23,
+    "hz": 888,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel07.mp3",
+    "seconds": 1.47,
+    "hz": 1123,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel08.mp3",
+    "seconds": 0.78,
+    "hz": 1049,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel09.mp3",
+    "seconds": 0.55,
+    "hz": 1057,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel10.mp3",
+    "seconds": 0.91,
+    "hz": 1167,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel11.mp3",
+    "seconds": 0.79,
+    "hz": 1163,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel12.mp3",
+    "seconds": 1.26,
+    "hz": 1053,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel13.mp3",
+    "seconds": 1.02,
+    "hz": 1160,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel14.mp3",
+    "seconds": 1.33,
+    "hz": 1123,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel15.mp3",
+    "seconds": 0.92,
+    "hz": 1070,
+    "source": "Kenney music-jingles (CC0)"
+   },
+   {
+    "file": "jingle/kn-jingles-steel16.mp3",
+    "seconds": 0.86,
+    "hz": 1265,
+    "source": "Kenney music-jingles (CC0)"
+   }
+  ]
+ }
+}

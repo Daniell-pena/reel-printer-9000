@@ -2,107 +2,93 @@
 
 [English](README.md) · **Español**
 
-Un plugin de Claude Code para gente que nunca ha editado un video. Pones tus clips crudos del teléfono en una carpeta, escribes un comando y sale un Reel, TikTok o Short terminado.
+Graba tu voz, escribe un guion corto y corre un comando. Sale un Reel, TikTok o Short terminado.
 
 ![Ejemplo hecho con un comando](docs/example.gif)
 
-[Mira el ejemplo con sonido](docs/example.mp4). Salió de cuatro clips crudos de [Redline](https://github.com/Daniell-pena/redline), con voz de computadora y una frase repetida a propósito. El plugin quitó solo la toma mala.
+[Míralo con sonido](docs/example.mp4). Todo lo que se ve sale de [este guion](examples/four-questions/script.json).
 
 ## Instalar
 
-En Claude Code:
+Necesitas Python 3.10 o más nuevo, [ffmpeg](https://ffmpeg.org/download.html) y Chrome o Edge.
+
+### Con Claude Code
 
 ```
 /plugin marketplace add Daniell-pena/reel-printer-9000
 /plugin install reel-printer-9000@reel-printer
 ```
 
-Después:
+Abre la carpeta donde guardas tus videos y luego:
 
 ```
 /setup
-/reel mis-clips
+/reel mi-grabacion.mp4
 ```
 
-`/setup` te pregunta colores, letras e idioma, encuentra ffmpeg e instala lo que falta. Se hace una sola vez.
+### Sin Claude Code
 
-Necesitas [Claude Code](https://claude.com/claude-code), Python 3.10 o más nuevo, y ffmpeg.
+```
+git clone https://github.com/Daniell-pena/reel-printer-9000
+cd reel-printer-9000
+python scripts/setup.py --language es
+```
 
-## Lo que sale
+Ahora haz el ejemplo. En Windows:
 
-![Cuadros del ejemplo terminado](docs/sheet.jpg)
+```
+.venv\Scripts\python engine\make.py examples\four-questions
+```
 
-- **Corta por tu voz.** Quita las pausas largas. Si dices una frase dos veces, se queda con la última.
-- **Subtítulos** que siguen tus palabras y no te tapan la cara.
-- **Tus capturas en pantalla** cuando las nombras, en cuatro formas: ventana, escena, pantalla completa o mitad de arriba.
-- **429 efectos de sonido** en 19 grupos (clic, tecla, dinero, error, notificación y más), sin repetir en el mismo video.
-- **Música suave** que baja cuando hablas.
-- **Color HDR corregido clip por clip**, para que lo grabado con iPhone no salga gris.
-- **Volumen final cerca de -14 LUFS**, medido en el archivo terminado.
-- **Una frase al principio y un botón al final**, si los quieres.
+En Mac o Linux:
 
-Cada vez deja el video, una versión sin música, un archivo `.srt` y una hoja con cuadros para revisarlo rápido.
+```
+.venv/bin/python engine/make.py examples/four-questions
+```
 
-## Comandos
+El video queda en `out/four-questions.mp4`.
+
+## Lo que hace
+
+![Cuadros del ejemplo](docs/sheet.jpg)
+
+- **Las tomas buenas.** Si dices una frase dos veces, queda la última. Las pausas largas se van.
+- **Ventanas que se abren en la palabra que dices**, con un mouse que hace clic, marca y escribe.
+- **Ocho tipos de escena:** navegador, barra de dirección, ficha, factura, barras, dos ventanas, lista y post guardado.
+- **Tú en cámara, si quieres.** Te recorta de tu cuarto y sales por delante del marco, debajo de la ventana. Sin zoom encima de ti.
+- **Subtítulos** palabra por palabra, con las palabras clave en naranja.
+- **429 sonidos** y una música suave que puedes usar.
+- **Cambios rápidos.** Solo se dibujan otra vez las escenas que editas.
+- **1080 x 1920, 30 cuadros por segundo, cerca de -14 LUFS**, listo para publicar.
+
+## Haz el tuyo
+
+Copia `examples/four-questions`, cambia las palabras en `script.json` y pon tu grabación al lado. Escribe `"language": "es"` si hablas en español. Todos los campos están en [docs/script-format.es.md](docs/script-format.es.md).
+
+Para salir en cámara, corre una vez `python scripts/setup.py --model`. Descarga un archivo de 176 MB que te recorta del fondo.
 
 | Comando | Qué hace |
 |---|---|
-| `/setup` | Guarda tu marca. Una sola vez. |
-| `/reel <carpeta>` | Entran clips crudos, sale el video. |
-| `/caption <video>` | Escribe el texto del post. |
-| `/imagen <idea>` | Fondos e iconos, con las opciones gratis primero. |
-| `/viral <links>` | Saca los números públicos de videos que funcionaron. |
+| `engine/make.py my-reel --sheet` | Una hoja de cuadros, para revisar antes del video completo |
+| `engine/make.py my-reel` | El video |
+| `engine/takes.py my-clips` | Lo que dijiste en cada clip |
+| `engine/check.py my-reel/script.json` | Busca palabras que faltan, silencios y cuadros vacíos |
+| `engine/find_flashes.py video.mp4` | Busca cuadros que parpadean |
+| `engine/quickfix.py in.mp4 out.mp4` | Arregla cuadros sueltos sin dibujar otra vez |
+| `engine/review_gemini.py` | Segunda opinión opcional, con tu propia clave de Gemini |
+| `scripts/screens.py my-reel/screens` | Convierte tus páginas HTML en imágenes para las ventanas |
 
-Si otro plugin usa el mismo nombre, escribe el largo: `/reel-printer-9000:reel`.
+## Bueno saber
 
-## Poner algo en pantalla
-
-Agrega `apoyo.json` junto a tus clips, o deja que Claude lo escriba:
-
-```json
-[
-  {"cuando": "entré a la página", "archivo": "web.png", "segundos": 3, "modo": "ventana", "titulo": "La página"},
-  {"cuando": "le doy clic", "sonido": "click"}
-]
-```
-
-`cuando` son las palabras que dices. `archivo` es la imagen o el video que se ve. `modo` es `ventana`, `escena`, `lleno` o `mitad`.
-
-## Usarlo sin Claude Code
-
-```sh
-git clone https://github.com/Daniell-pena/reel-printer-9000
-cd reel-printer-9000
-pip install -r requirements.txt
-python tools/verificar.py
-python tools/reel.py mis-clips --gancho "Tu frase" --cta "Guárdalo"
-```
-
-| Opción | Qué hace |
-|---|---|
-| `--solo-texto` | Muestra lo que oyó y lo que quitaría. No hace el video. |
-| `--quitar 3,7` / `--dejar 2` | Quita o recupera una frase por su número. |
-| `--corrige "jeison=JSON"` | Arregla una palabra que oyó mal. |
-| `--guion guion.txt` | Si leíste un texto, se queda con la última toma de cada línea. |
-| `--musica no` | Sin música. También acepta tu propio archivo. |
-
-Otras herramientas en `tools/`: `pantalla.py` captura una página web y resalta una frase, `arreglo.py` busca flashes en un video terminado (con tomas muy oscuras puede avisar de más), `sonidos.py` lista los sonidos.
-
-## Lo que no hace
-
-- Nunca pasa tu video por un generador. Tu cara se queda como es.
-- No pone filtros ni suaviza la piel.
-- No publica nada por ti.
-- Necesita una voz. Un video sin hablar no es para esta herramienta.
-
-## Bueno saberlo
-
-- El render tarda unas 3 a 8 veces lo que dura el video, en una laptop normal sin tarjeta gráfica.
-- La transcripción corre en tu computadora. La primera vez descarga el modelo de voz.
-- Probado en Windows 11 con Python 3.12. En Mac y Linux debería funcionar, pero todavía no lo he probado.
+- Tus grabaciones se quedan en tu computadora. Solo `review_gemini.py` sube un video, y solo si lo corres.
+- La primera vez descarga el modelo Whisper que escucha tu voz, unos 480 MB.
+- No publica por ti.
+- Probado en Windows 11 con Chrome. En Mac y Linux debería funcionar, pero no lo he probado.
+- Si Windows bloquea un paquete, permítelo o pregunta a quien maneja tu computadora.
+- La versión vieja está en el [historial](https://github.com/Daniell-pena/reel-printer-9000/commits/main).
 
 ## Licencia
 
-El código es [MIT](LICENSE). Los sonidos son CC0 o MIT ([lista](sonidos/LICENCIAS.txt)). Las letras usan la Open Font License.
+[MIT](LICENSE). Los sonidos, letras y modelos tienen la suya, en [LICENSES.md](LICENSES.md).
 
 Hecho por [Daniel Pena](https://github.com/Daniell-pena).

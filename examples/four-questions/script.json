@@ -1,0 +1,244 @@
+{
+ "id": "four-questions",
+ "language": "en",
+ "handle": "@yourname",
+ "voice": "voice.mp3",
+ "music": "music.mp3",
+ "music_volume": 0.14,
+ "scenes": [
+  {
+   "say": "Four questions before you pay for a website.",
+   "title": ["4 questions before you", "pay for a website"],
+   "background": "petrol",
+   "keywords": ["pay", "website"],
+   "events": {"q": 0.55, "p": "@website|.5"},
+   "sounds": [[0.36, "transition/co-whoosh-03", 0.15], ["q+.1", "up/co-rise-02", 0.16], ["p", "click/kn-mouseclick1", 0.2]],
+   "visual": {
+    "type": "screen",
+    "url": "southstreet.example",
+    "image": "screens/shop.jpg",
+    "camera": [[0, 700, 587, 1], [0.9, 640, 560, 1.08, 1.6]],
+    "numbers": {"count": 4, "suffix": "?", "at": "q"},
+    "clicks": [{"at": "p", "x": 200, "y": 560}]
+   }
+  },
+  {
+   "say": "If they can't answer them, don't pay.",
+   "title": ["If they can't answer", "don't pay"],
+   "background": "bay",
+   "keywords": ["don't", "pay"],
+   "events": {"n": "@pay|.4"},
+   "sounds": [[0.5, "scroll/kn-scroll-002", 0.16], ["n", "error/kn-error-004", 0.17]],
+   "visual": {
+    "type": "screen",
+    "url": "Checkout",
+    "image": "screens/checkout.jpg",
+    "camera": [[0, 700, 300, 1.02], [0.4, 700, 950, 1.02, 0.55]],
+    "marks": [
+     {"kind": "cross", "at": "n", "x": 290, "y": 1000, "w": 820, "h": 122, "click": true},
+     {"kind": "wrong", "at": "n+.22", "x": 1080, "y": 940, "w": 130}
+    ]
+   }
+  },
+  {
+   "say": "One. Is the domain in my name?",
+   "title": ["1. Is the domain", "in my name?"],
+   "background": "petrol",
+   "keywords": ["one", "domain", "name"],
+   "events": {"d": "@domain|.4", "n": "@name|.6"},
+   "sounds": [["d", "click/kn-click1", 0.18], ["n", "highlight/co-highlight-02", 0.2]],
+   "visual": {
+    "type": "screen",
+    "url": "Domain lookup",
+    "image": "screens/domain.jpg",
+    "camera": [[0, 480, 330, 1.2], [0.3, 480, 470, 1.4, 0.6]],
+    "marks": [
+     {"kind": "highlight", "at": "d", "x": 514, "y": 306, "w": 238, "h": 42},
+     {"kind": "box", "at": "n", "x": 76, "y": 512, "w": 730, "h": 62, "click": true}
+    ]
+   }
+  },
+  {
+   "say": "The domain is your address on the internet.",
+   "title": ["The domain is", "your address online"],
+   "background": "bay",
+   "keywords": ["address", "internet"],
+   "events": {"d": "@address|.55"},
+   "sounds": [[0.5, "key/co-key-03", 0.17], [0.66, "key/co-key-07", 0.15], ["d", "success/kn-confirmation-002", 0.16]],
+   "visual": {"type": "address", "text": "yourbusiness.com", "image": "screens/shop.jpg", "note": "your address", "at": "d"}
+  },
+  {
+   "say": "If it's in someone else's name, someone else is in charge.",
+   "title": ["Someone else's name?", "Someone else decides"],
+   "background": "petrol",
+   "keywords": ["someone", "else", "charge"],
+   "events": {"o": "@name|.2", "m": "@charge|.1", "f": "@charge|.7"},
+   "sounds": [
+    ["o", "error/kn-error-002", 0.16],
+    ["m-.3", "transition/co-whoosh-08", 0.15],
+    ["f", "hit/kn-impactplank-medium-001", 0.17]
+   ],
+   "visual": {
+    "type": "record",
+    "header": "Domain owner",
+    "rows": [["Domain:", "yourbusiness.com"], ["Expires:", "March 4, 2027"]],
+    "label": "Name:",
+    "old": "You",
+    "new": "Someone else",
+    "at": "o",
+    "question": {"text": "Who decides about your website?", "answer": "Someone else", "at": "m", "answer_at": "f"}
+   }
+  },
+  {
+   "say": "Two. Can I change a price or a photo myself?",
+   "title": ["2. Can I change prices", "and photos myself?"],
+   "background": "bay",
+   "keywords": ["two", "price", "photo", "myself"],
+   "events": {"p": "@price|.4", "f": "@photo|.6"},
+   "sounds": [["p", "key/co-key-05", 0.2], ["p+.36", "key/co-key-11", 0.18], ["f", "click/kn-click3", 0.2]],
+   "visual": {
+    "type": "screen",
+    "url": "Edit product",
+    "image": "screens/editor.jpg",
+    "camera": [[0, 700, 430, 1.05], [0.4, 480, 400, 1.5, 0.5], ["f-.35", 1140, 330, 1.6, 0.45]],
+    "marks": [
+     {"kind": "type", "at": "p", "x": 333, "y": 362, "w": 185, "h": 40, "from": "180", "to": "150", "size": 26},
+     {"kind": "box", "at": "p-.2", "x": 292, "y": 345, "w": 354, "h": 73},
+     {"kind": "box", "at": "f", "x": 990, "y": 160, "w": 350, "h": 296, "click": true}
+    ]
+   }
+  },
+  {
+   "say": "If you can't, ask how much they charge for every change.",
+   "title": ["Ask what they charge", "for every change"],
+   "background": "petrol",
+   "keywords": ["ask", "charge", "change"],
+   "events": {"c": "@charge|.6"},
+   "sounds": [
+    [0.42, "image/kn-card-place-1", 0.16],
+    [0.72, "image/kn-card-place-2", 0.16],
+    [1.02, "image/kn-card-place-3", 0.16],
+    ["c", "question/kn-question-002", 0.18]
+   ],
+   "visual": {
+    "type": "invoice",
+    "header": "Invoice",
+    "columns": ["Change", "Price"],
+    "rows": [["Change a price", "$ ?"], ["Change a photo", "$ ?"], ["Change some text", "$ ?"]],
+    "total": {"label": "Total", "price": "$ ?", "at": "c"}
+   }
+  },
+  {
+   "say": "Three. How much will I pay every month?",
+   "title": ["3. How much will I pay", "every month?"],
+   "background": "bay",
+   "keywords": ["three", "pay", "month"],
+   "events": {"m": "@month|.1"},
+   "sounds": [[0.7, "highlight/co-highlight-04", 0.17], ["m", "highlight/co-highlight-06", 0.18]],
+   "visual": {
+    "type": "screen",
+    "url": "Website plans",
+    "image": "screens/plans.jpg",
+    "camera": [[0, 700, 300, 1.45], [0.4, 420, 330, 1.9, 0.5], ["m-.5", 980, 330, 1.9, 0.6]],
+    "marks": [
+     {"kind": "highlight", "at": 0.7, "x": 84, "y": 244, "w": 116, "h": 54},
+     {"kind": "highlight", "at": 0.95, "x": 409, "y": 244, "w": 116, "h": 54},
+     {"kind": "highlight", "at": "m-.1", "x": 735, "y": 244, "w": 116, "h": 54},
+     {"kind": "highlight", "at": "m+.15", "x": 1060, "y": 244, "w": 116, "h": 54, "click": true}
+    ]
+   }
+  },
+  {
+   "say": "Some tell you what it costs to build it, but not what it costs to keep it.",
+   "title": ["Building it is one price", "Keeping it is another"],
+   "background": "petrol",
+   "keywords": ["build", "keep"],
+   "events": {"h": "@build|.4", "t": "@keep|.4"},
+   "sounds": [["h", "hit/kn-impactplank-medium-003", 0.18], ["t-.3", "up/co-rise-04", 0.17]],
+   "visual": {
+    "type": "compare_bars",
+    "left": {"label": "Build it", "block": "once", "note": "one payment", "at": "h"},
+    "right": {
+     "label": "Keep it",
+     "blocks": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+     "note": "every\nmonth",
+     "at": "t"
+    }
+   }
+  },
+  {
+   "say": "Four, the most important one. What happens if I leave?",
+   "title": ["4. What happens", "if I leave?"],
+   "background": "bay",
+   "keywords": ["four", "important", "leave"],
+   "events": {"q": "@what|.5", "v": "@leave|.6"},
+   "sounds": [["q", "scroll/kn-scroll-004", 0.16], ["v", "click/kn-click4", 0.2]],
+   "visual": {
+    "type": "screen",
+    "url": "Settings / Export",
+    "image": "screens/export.jpg",
+    "camera": [[0, 440, 300, 1.45], [0.35, 440, 200, 1.55, 0.5], ["q-.3", 420, 356, 1.65, 0.6]],
+    "marks": [
+     {"kind": "highlight", "at": 0.6, "x": 54, "y": 46, "w": 466, "h": 56},
+     {"kind": "box", "at": "v-.1", "x": 50, "y": 464, "w": 368, "h": 100, "click": true}
+    ]
+   }
+  },
+  {
+   "say": "Ask if you keep the website, or if you start from zero.",
+   "title": ["Do you keep the website", "or start from zero?"],
+   "background": "petrol",
+   "keywords": ["keep", "website", "zero"],
+   "events": {"l": "@keep|.35", "z": "@zero|.6"},
+   "sounds": [
+    ["l", "success/kn-confirmation-003", 0.18],
+    ["z-.7", "transition/co-whoosh-11", 0.15],
+    ["z", "error/kn-error-006", 0.17]
+   ],
+   "visual": {
+    "type": "two_windows",
+    "top": {"url": "yourbusiness.com", "image": "screens/shop.jpg", "tag": "You keep the website", "at": "l"},
+    "bottom": {"url": "yourbusiness.com", "image": "screens/gone.jpg", "tag": "You start from zero", "at": "z"}
+   }
+  },
+  {
+   "say": "And get all four answers in writing.",
+   "title": ["Get all 4 answers", "in writing"],
+   "background": "bay",
+   "keywords": ["four", "writing"],
+   "events": {"e": "@writing|.4"},
+   "sounds": [
+    [0.6, "click/kn-select-001", 0.16],
+    [0.82, "click/kn-select-002", 0.16],
+    [1.04, "click/kn-select-003", 0.16],
+    ["e", "success/kn-confirmation-001", 0.18]
+   ],
+   "visual": {
+    "type": "checklist",
+    "items": [
+     "Is the domain in my name?",
+     "Can I change prices and photos?",
+     "How much will I pay every month?",
+     "What happens if I leave?"
+    ],
+    "note": "In writing",
+    "at": "e"
+   }
+  },
+  {
+   "say": "Save this video for the day someone wants to sell you a website.",
+   "title": ["Save this video", "for that day"],
+   "background": "petrol",
+   "keywords": ["save", "sell", "website"],
+   "events": {"g": 0.5},
+   "sounds": [["g+.05", "click/kn-metalclick", 0.2], ["g+.3", "notification/kn-pepsound3", 0.15]],
+   "visual": {
+    "type": "saved_post",
+    "title": ["4 questions before you", "pay for a website"],
+    "numbers": 4,
+    "tag": "Saved",
+    "at": "g"
+   }
+  }
+ ]
+}

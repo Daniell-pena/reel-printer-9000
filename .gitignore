@@ -1,10 +1,13 @@
-mi-marca.json
-proyectos/
-fonts/*.ttf
-fonts/*.otf
-!fonts/BigShoulders-Bold.ttf
-!fonts/CrimsonPro-Italic.ttf
+# your settings, keys and videos stay on your computer
+/config.json
+.env
+/work/
+/out/
+/models/
+/reels/
+*.onnx
 .venv/
 __pycache__/
 *.pyc
+node_modules/
 .DS_Store
