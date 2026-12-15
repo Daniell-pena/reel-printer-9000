@@ -1,4 +1,4 @@
-@font-face{font-family:AR;src:url(../../../templates/fonts/Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:AR;src:url(Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}
 *{box-sizing:border-box;margin:0;padding:0}body{width:1400px;min-height:1174px;font:400 22px/1.45 AR;color:#1d2a2e;background:#fff}
 h1,h2,h3{letter-spacing:-.02em;line-height:1.1}.row{display:flex}.btn{display:inline-block;background:#23473b;color:#fff;font-weight:700;padding:16px 30px;border-radius:8px}
 table{border-collapse:collapse;width:100%}input,.in{border:1.5px solid #9fb0b5;border-radius:6px;padding:10px 14px;background:#fff;display:block}

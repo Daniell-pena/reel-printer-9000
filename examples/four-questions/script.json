@@ -9,7 +9,7 @@
   {
    "say": "Four questions before you pay for a website.",
    "title": ["4 questions before you", "pay for a website"],
-   "background": "petrol",
+   "background": "ink",
    "keywords": ["pay", "website"],
    "events": {"q": 0.55, "p": "@website|.5"},
    "sounds": [[0.36, "transition/co-whoosh-03", 0.15], ["q+.1", "up/co-rise-02", 0.16], ["p", "click/kn-mouseclick1", 0.2]],
@@ -25,7 +25,7 @@
   {
    "say": "If they can't answer them, don't pay.",
    "title": ["If they can't answer", "don't pay"],
-   "background": "bay",
+   "background": "press",
    "keywords": ["don't", "pay"],
    "events": {"n": "@pay|.4"},
    "sounds": [[0.5, "scroll/kn-scroll-002", 0.16], ["n", "error/kn-error-004", 0.17]],
@@ -43,7 +43,7 @@
   {
    "say": "One. Is the domain in my name?",
    "title": ["1. Is the domain", "in my name?"],
-   "background": "petrol",
+   "background": "ink",
    "keywords": ["one", "domain", "name"],
    "events": {"d": "@domain|.4", "n": "@name|.6"},
    "sounds": [["d", "click/kn-click1", 0.18], ["n", "highlight/co-highlight-02", 0.2]],
@@ -61,7 +61,7 @@
   {
    "say": "The domain is your address on the internet.",
    "title": ["The domain is", "your address online"],
-   "background": "bay",
+   "background": "press",
    "keywords": ["address", "internet"],
    "events": {"d": "@address|.55"},
    "sounds": [[0.5, "key/co-key-03", 0.17], [0.66, "key/co-key-07", 0.15], ["d", "success/kn-confirmation-002", 0.16]],
@@ -70,7 +70,7 @@
   {
    "say": "If it's in someone else's name, someone else is in charge.",
    "title": ["Someone else's name?", "Someone else decides"],
-   "background": "petrol",
+   "background": "ink",
    "keywords": ["someone", "else", "charge"],
    "events": {"o": "@name|.2", "m": "@charge|.1", "f": "@charge|.7"},
    "sounds": [
@@ -92,7 +92,7 @@
   {
    "say": "Two. Can I change a price or a photo myself?",
    "title": ["2. Can I change prices", "and photos myself?"],
-   "background": "bay",
+   "background": "press",
    "keywords": ["two", "price", "photo", "myself"],
    "events": {"p": "@price|.4", "f": "@photo|.6"},
    "sounds": [["p", "key/co-key-05", 0.2], ["p+.36", "key/co-key-11", 0.18], ["f", "click/kn-click3", 0.2]],
@@ -111,7 +111,7 @@
   {
    "say": "If you can't, ask how much they charge for every change.",
    "title": ["Ask what they charge", "for every change"],
-   "background": "petrol",
+   "background": "ink",
    "keywords": ["ask", "charge", "change"],
    "events": {"c": "@charge|.6"},
    "sounds": [
@@ -131,7 +131,7 @@
   {
    "say": "Three. How much will I pay every month?",
    "title": ["3. How much will I pay", "every month?"],
-   "background": "bay",
+   "background": "press",
    "keywords": ["three", "pay", "month"],
    "events": {"m": "@month|.1"},
    "sounds": [[0.7, "highlight/co-highlight-04", 0.17], ["m", "highlight/co-highlight-06", 0.18]],
@@ -151,7 +151,7 @@
   {
    "say": "Some tell you what it costs to build it, but not what it costs to keep it.",
    "title": ["Building it is one price", "Keeping it is another"],
-   "background": "petrol",
+   "background": "ink",
    "keywords": ["build", "keep"],
    "events": {"h": "@build|.4", "t": "@keep|.4"},
    "sounds": [["h", "hit/kn-impactplank-medium-003", 0.18], ["t-.3", "up/co-rise-04", 0.17]],
@@ -169,7 +169,7 @@
   {
    "say": "Four, the most important one. What happens if I leave?",
    "title": ["4. What happens", "if I leave?"],
-   "background": "bay",
+   "background": "press",
    "keywords": ["four", "important", "leave"],
    "events": {"q": "@what|.5", "v": "@leave|.6"},
    "sounds": [["q", "scroll/kn-scroll-004", 0.16], ["v", "click/kn-click4", 0.2]],
@@ -187,7 +187,7 @@
   {
    "say": "Ask if you keep the website, or if you start from zero.",
    "title": ["Do you keep the website", "or start from zero?"],
-   "background": "petrol",
+   "background": "ink",
    "keywords": ["keep", "website", "zero"],
    "events": {"l": "@keep|.35", "z": "@zero|.6"},
    "sounds": [
@@ -204,7 +204,7 @@
   {
    "say": "And get all four answers in writing.",
    "title": ["Get all 4 answers", "in writing"],
-   "background": "bay",
+   "background": "press",
    "keywords": ["four", "writing"],
    "events": {"e": "@writing|.4"},
    "sounds": [
@@ -228,7 +228,7 @@
   {
    "say": "Save this video for the day someone wants to sell you a website.",
    "title": ["Save this video", "for that day"],
-   "background": "petrol",
+   "background": "ink",
    "keywords": ["save", "sell", "website"],
    "events": {"g": 0.5},
    "sounds": [["g+.05", "click/kn-metalclick", 0.2], ["g+.3", "notification/kn-pepsound3", 0.15]],

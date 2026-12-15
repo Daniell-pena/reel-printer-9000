@@ -56,7 +56,8 @@ The video is in `out/four-questions.mp4`.
 - **Windows that open on the word you say**, with a mouse that clicks, marks and types.
 - **Eight kinds of scenes:** browser, address bar, record, invoice, bars, two windows, checklist and saved post.
 - **You on camera, if you want.** You are cut out of your room and step in front of the frame, under the window. No zooms on you.
-- **Subtitles** word by word, with the key words in orange.
+- **A print shop look.** Printer paper with sprocket holes, condensed headlines, a yellow proof strip and magenta crop marks.
+- **Subtitles** word by word, with the key words on a yellow strip.
 - **429 sounds** and a soft music track you can use.
 - **Fast changes.** Only the scenes you edit are drawn again.
 - **1080 x 1920, 30 fps, about -14 LUFS**, ready to post.

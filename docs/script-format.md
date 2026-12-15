@@ -41,10 +41,10 @@ The full example is in [examples/four-questions/script.json](../examples/four-qu
 | Field | What it is |
 |---|---|
 | `say` | The exact words you say in this scene |
-| `title` | Two lines. The second one is handwritten on an orange strip |
+| `title` | Two lines. The first in condensed capitals, the second in italic serif on a yellow strip |
 | `face` | `true` puts you under the window. Needs a video recording and the cutout model |
-| `background` | `light` with a person, `petrol` or `bay` without |
-| `keywords` | Words that light up orange in the subtitles |
+| `background` | `paper` with a person, `ink` or `press` without. The old names `light`, `petrol` and `bay` still work |
+| `keywords` | Words that get a yellow strip in the subtitles |
 | `events` | Names for moments, used by `sounds` and `visual` |
 | `sounds` | `[time, "folder/name", volume]`, volume from `.15` to `.25` |
 | `visual` | What opens in the window |
@@ -99,4 +99,4 @@ The example uses all of them.
 
 ## Change the look
 
-Colors, fonts and layout are in [templates/reel.html](../templates/reel.html). The grids are made by `scripts/backgrounds.py` and the example music by `scripts/music.py`. To turn your own HTML pages into images for the windows, use `scripts/screens.py`.
+Colors, fonts and layout are in [templates/reel.html](../templates/reel.html). The backgrounds and the cursor are made by `scripts/backgrounds.py` and the example music by `scripts/music.py`. To turn your own HTML pages into images for the windows, use `scripts/screens.py`.

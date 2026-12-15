@@ -56,7 +56,8 @@ El video queda en `out/four-questions.mp4`.
 - **Ventanas que se abren en la palabra que dices**, con un mouse que hace clic, marca y escribe.
 - **Ocho tipos de escena:** navegador, barra de dirección, ficha, factura, barras, dos ventanas, lista y post guardado.
 - **Tú en cámara, si quieres.** Te recorta de tu cuarto y sales por delante del marco, debajo de la ventana. Sin zoom encima de ti.
-- **Subtítulos** palabra por palabra, con las palabras clave en naranja.
+- **Estilo de imprenta.** Papel de impresora con perforaciones, títulos condensados, una cinta amarilla de prueba y marcas de corte magenta.
+- **Subtítulos** palabra por palabra, con las palabras clave sobre una cinta amarilla.
 - **429 sonidos** y una música suave que puedes usar.
 - **Cambios rápidos.** Solo se dibujan otra vez las escenas que editas.
 - **1080 x 1920, 30 cuadros por segundo, cerca de -14 LUFS**, listo para publicar.

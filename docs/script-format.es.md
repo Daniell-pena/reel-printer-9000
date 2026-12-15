@@ -41,10 +41,10 @@ El ejemplo completo está en [examples/four-questions/script.json](../examples/f
 | Campo | Qué es |
 |---|---|
 | `say` | Las palabras exactas que dices |
-| `title` | Dos líneas. La segunda va a mano sobre una cinta naranja |
+| `title` | Dos líneas. La primera en mayúsculas condensadas, la segunda en cursiva con serifa sobre una cinta amarilla |
 | `face` | `true` te pone debajo de la ventana. Pide un video y el modelo de recorte |
-| `background` | `light` con persona, `petrol` o `bay` sin persona |
-| `keywords` | Palabras que salen en naranja en los subtítulos |
+| `background` | `paper` con persona, `ink` o `press` sin persona. Los nombres viejos `light`, `petrol` y `bay` siguen sirviendo |
+| `keywords` | Palabras que salen sobre una cinta amarilla en los subtítulos |
 | `events` | Nombres de momentos, para usar en `sounds` y `visual` |
 | `sounds` | `[tiempo, "carpeta/nombre", volumen]`, volumen de `.15` a `.25` |
 | `visual` | Lo que se abre en la ventana |
@@ -99,4 +99,4 @@ El ejemplo las usa todas.
 
 ## Cambiar el estilo
 
-Los colores, letras y posiciones están en [templates/reel.html](../templates/reel.html). Las cuadrículas salen de `scripts/backgrounds.py` y la música del ejemplo de `scripts/music.py`. Para convertir tus páginas HTML en imágenes usa `scripts/screens.py`.
+Los colores, letras y posiciones están en [templates/reel.html](../templates/reel.html). Los fondos y el cursor salen de `scripts/backgrounds.py` y la música del ejemplo de `scripts/music.py`. Para convertir tus páginas HTML en imágenes usa `scripts/screens.py`.
