@@ -1,0 +1,51 @@
+# Installs it from zero and makes the example video, the same way the README says.
+name: Makes the example
+
+on:
+  push:
+    paths: ["engine/**", "scripts/**", "templates/**", "examples/**", "requirements.txt", ".github/workflows/test.yml"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  example:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: Mac, os: macos-latest, ffmpeg: brew install ffmpeg, python: .venv/bin/python }
+          - { name: Linux, os: ubuntu-latest, ffmpeg: sudo apt-get update && sudo apt-get install -y ffmpeg, python: .venv/bin/python }
+          - { name: Windows, os: windows-latest, ffmpeg: choco install ffmpeg -y --no-progress, python: .venv\Scripts\python }
+    env:
+      PYTHONUTF8: 1
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg
+        run: ${{ matrix.ffmpeg }}
+      - name: Set up
+        run: python scripts/setup.py
+      - name: Make the example
+        run: ${{ matrix.python }} engine/make.py examples/four-questions
+      - name: Check the video
+        run: ${{ matrix.python }} engine/check.py examples/four-questions/script.json
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: video-${{ matrix.name }}
+          path: |
+            out/four-questions.mp4
+            work/four-questions/sheet.jpg
+          retention-days: 14
