@@ -84,7 +84,8 @@ Para salir en cámara, corre una vez `python scripts/setup.py --model`. Descarga
 - Tus grabaciones se quedan en tu computadora. Solo `review_gemini.py` sube un video, y solo si lo corres.
 - La primera vez descarga el modelo Whisper que escucha tu voz, unos 480 MB.
 - No publica por ti.
-- Probado en Windows 11 con Chrome. En Mac y Linux debería funcionar, pero no lo he probado.
+- Probado en Windows 11, Mac y Linux. [Una prueba automática](https://github.com/Daniell-pena/reel-printer-9000/actions/workflows/test.yml) lo instala desde cero en cada uno y hace el ejemplo.
+- Salir en cámara solo está probado en Windows.
 - Si Windows bloquea un paquete, permítelo o pregunta a quien maneja tu computadora.
 - La versión vieja está en el [historial](https://github.com/Daniell-pena/reel-printer-9000/commits/main).
 
@@ -92,4 +93,4 @@ Para salir en cámara, corre una vez `python scripts/setup.py --model`. Descarga
 
 [MIT](LICENSE). Los sonidos, letras y modelos tienen la suya, en [LICENSES.md](LICENSES.md).
 
-Hecho por [Daniel Pena](https://github.com/Daniell-pena).
+Hecho por [Daniel Pena](https://danielpena.dev). Hago páginas web, apps y automatizaciones para negocios.

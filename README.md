@@ -84,7 +84,8 @@ To appear on camera, run `python scripts/setup.py --model` once. It downloads a 
 - Your recordings stay on your computer. Only `review_gemini.py` uploads a video, and only when you run it.
 - The first run downloads the Whisper listening model, about 480 MB.
 - It does not post for you.
-- Tested on Windows 11 with Chrome. Mac and Linux should work, but I have not tested them.
+- Tested on Windows 11, Mac and Linux. [An automatic test](https://github.com/Daniell-pena/reel-printer-9000/actions/workflows/test.yml) installs it from zero on each one and makes the example.
+- Putting yourself on camera is only tested on Windows.
 - If Windows blocks a package, allow it or ask whoever manages your computer.
 - The old version is in the [history](https://github.com/Daniell-pena/reel-printer-9000/commits/main).
 
@@ -92,4 +93,4 @@ To appear on camera, run `python scripts/setup.py --model` once. It downloads a 
 
 [MIT](LICENSE). Sounds, fonts and models have their own, in [LICENSES.md](LICENSES.md).
 
-Made by [Daniel Pena](https://github.com/Daniell-pena).
+Made by [Daniel Pena](https://danielpena.dev). I build websites, apps and automations for businesses.
