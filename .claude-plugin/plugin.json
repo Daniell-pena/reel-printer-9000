@@ -2,7 +2,7 @@
   "name": "reel-printer-9000",
   "version": "2.0.0",
   "description": "Turns your recording and a short script into a finished Reel, TikTok or Short: picks the good takes, opens realistic windows on the word you say, adds subtitles, sounds and music, and checks the result.",
-  "author": { "name": "Daniel Pena", "url": "https://github.com/Daniell-pena" },
+  "author": { "name": "Daniel Pena", "url": "https://danielpena.dev" },
   "homepage": "https://github.com/Daniell-pena/reel-printer-9000",
   "repository": "https://github.com/Daniell-pena/reel-printer-9000",
   "license": "MIT",
