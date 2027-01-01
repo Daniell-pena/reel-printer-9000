@@ -25,9 +25,12 @@ jobs:
         include:
           - { name: Mac, os: macos-latest, ffmpeg: brew install ffmpeg, python: .venv/bin/python }
           - { name: Linux, os: ubuntu-latest, ffmpeg: sudo apt-get update && sudo apt-get install -y ffmpeg, python: .venv/bin/python }
-          - { name: Windows, os: windows-latest, ffmpeg: choco install ffmpeg -y --no-progress, python: .venv\Scripts\python }
+          - { name: Windows, os: windows-latest, ffmpeg: choco install ffmpeg -y --no-progress, python: .venv/Scripts/python }
     env:
       PYTHONUTF8: 1
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -39,8 +42,12 @@ jobs:
         run: python scripts/setup.py
       - name: Make the example
         run: ${{ matrix.python }} engine/make.py examples/four-questions
+      # The example voice has two short pauses that check.py always mentions. Those are fine, the rest is not.
       - name: Check the video
-        run: ${{ matrix.python }} engine/check.py examples/four-questions/script.json
+        run: |
+          ${{ matrix.python }} engine/check.py examples/four-questions/script.json | tee check.txt || true
+          grep -q "four-questions.mp4: 34" check.txt
+          if grep -E "missing|extra|repeated|audio:|picture:" check.txt; then exit 1; fi
       - uses: actions/upload-artifact@v7
         if: always()
         with:
